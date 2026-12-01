@@ -20,6 +20,7 @@ Edit Markdown files in `content/`, either on GitHub or locally, and commit your 
 | Students & Postdocs | `content/students-postdocs.md` |
 | Talks | `content/talks.md` |
 | Teaching | `content/teaching.md` |
+| ECOPRO | `content/ecopro.md` |
 
 The `+++` block at the top of each page contains its title. Below that, use Markdown headings, lists, and links. For example:
 
