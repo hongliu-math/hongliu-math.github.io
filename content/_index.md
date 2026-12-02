@@ -2,10 +2,11 @@
 title = 'Home'
 +++
 
-I am a mathematician at the [Academy of Mathematics and Systems Science, Chinese Academy of Sciences](https://english.amss.cas.cn/) (AMSS, CAS), in Beijing. Before joining AMSS, I led the [Extremal Combinatorics and Probability Group](/ecopro/) (ECOPRO) at the [Institute for Basic Science](https://www.ibs.re.kr/) in Daejeon, South Korea.
+I am a Distinguished Research Fellow at the [Academy of Mathematics and Systems Science, Chinese Academy of Sciences](https://english.amss.cas.cn/) (AMSS, CAS) in Beijing, where I started on December 1, 2026.
 
-Previously, I was on the faculty of the Mathematics Institute at the [University of Warwick](https://warwick.ac.uk/fac/sci/maths/) and held a [UKRI Future Leaders Fellowship](https://www.ukri.org/our-work/developing-people-and-skills/future-leaders-fellowships/). Before that, I was a [Leverhulme Early Career Fellow](https://www.leverhulme.ac.uk/early-career-fellowships), working with [Oleg Pikhurko](https://homepages.warwick.ac.uk/~maskat/). I received my Ph.D. in 2015 from the [University of Illinois Urbana-Champaign](https://math.illinois.edu/), advised by [József Balogh](https://math.illinois.edu/directory/profile/jobal).
+Before joining AMSS, I was the head of the [Extremal Combinatorics and Probability Group](/ecopro/) (**ECOPRO**) and a distinguished research fellow (首席科学家) at the [Institute for Basic Science](https://www.ibs.re.kr/) (**IBS**). Previously, I was a faculty and a [UKRI Future Leaders Fellow](https://www.ukri.org/our-work/developing-people-and-skills/future-leaders-fellowships/) at the Mathematics Institute at [University of Warwick](http://www.warwick.ac.uk/fac/sci/maths/). Before that, I was a [Leverhulme Early Career Fellow](https://www.leverhulme.ac.uk/early-career-fellowships), working with [Oleg Pikhurko](https://homepages.warwick.ac.uk/~maskat/). I got my Ph.D. in 2015 at [University of Illinois at Urbana Champaign](http://www.math.uiuc.edu/), advised by [Józsi Balogh](http://www.math.uiuc.edu/~jobal/).
 
+- At IBS, I co-organised the Discrete Math Seminar, the Virtual Discrete Math Colloquium and regular summer/winter schools at IBS. See the **[ECOPRO](/ecopro/)** page for more about the group.
 - Editorial board @ Combinatorica (2026.1-)
 - Associate editor @ SIAM Journal on Discrete Mathematics (2023.1-2025.12)
 
@@ -15,6 +16,7 @@ I am interested in extremal and probabilistic combinatorics, graph theory, discr
 
 ### Selected recent work
 
+- [Ground sets of intersecting set-pair systems and maximal intersecting families](https://arxiv.org/abs/2611.36499), *with Elizaveta Iarovikova, Andrey Kupavskii, Ilya Lobatskii, Yakov Shubin*
 - [A proof of Chvátal’s conjecture via a sharp correlation inequality](https://arxiv.org/abs/2609.19123), *with Fan Chang, Miao Liu*
 - [Solution of uniform Turán’s Tetrahedron Problem](https://arxiv.org/abs/2609.08336), *with Bartłomiej Kielak, Daniel Kráľ, Ander Lamaison, Xichao Shu, Zhuo Wu*
 - [The Erdős–Gallai bound for consecutive even cycle lengths](https://arxiv.org/abs/2608.27404), *with Yaobin Chen, Xia Wang, Xin Wei, Fan Yang*
