@@ -4,6 +4,8 @@ title = 'Publications'
 
 ## Preprints
 
+108. [Ground sets of intersecting set-pair systems and maximal intersecting families](https://arxiv.org/abs/2611.36499), 21 pages.  
+     *with Elizaveta Iarovikova, Andrey Kupavskii, Ilya Lobatskii, Yakov Shubin*
 109. [Asymptotics of the Brown–Erdős–Sós problem at integer exponents](https://arxiv.org/abs/2609.38115), 22 pages.  
      *with Ting-Wei Chao, Xinqi Huang*
 110. [A proof of Chvátal’s conjecture via a sharp correlation inequality](https://arxiv.org/abs/2609.19123), 13 pages.  

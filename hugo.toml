@@ -4,11 +4,11 @@ title = 'Hong Liu 刘鸿'
 disableKinds = ['taxonomy', 'term', 'RSS']
 
 [params]
-  description = 'Hong Liu, mathematician at the Institute for Basic Science. Research, publications, students, talks, and teaching in combinatorics.'
+  description = 'Hong Liu, mathematician at the Academy of Mathematics and Systems Science, Chinese Academy of Sciences. Research, publications, ECOPRO, and teaching.'
   name = 'Hong Liu'
   chineseName = '刘鸿'
   email = 'hongliu@ibs.re.kr'
-  affiliation = 'Institute for Basic Science · ECOPRO'
+  affiliation = 'Academy of Mathematics and Systems Science · Chinese Academy of Sciences'
   groupURL = 'https://www.ibs.re.kr/ecopro/'
 
 [[menus.main]]
@@ -35,6 +35,11 @@ disableKinds = ['taxonomy', 'term', 'RSS']
   name = 'Teaching'
   pageRef = '/teaching'
   weight = 60
+
+[[menus.main]]
+  name = 'ECOPRO'
+  pageRef = '/ecopro'
+  weight = 70
 
 [markup.goldmark.renderer]
   unsafe = false
