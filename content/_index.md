@@ -16,7 +16,6 @@ I am interested in extremal and probabilistic combinatorics, graph theory, discr
 
 ### Selected recent work
 
-- [Ground sets of intersecting set-pair systems and maximal intersecting families](https://arxiv.org/abs/2611.36499), *with Elizaveta Iarovikova, Andrey Kupavskii, Ilya Lobatskii, Yakov Shubin*
 - [A proof of Chvátal’s conjecture via a sharp correlation inequality](https://arxiv.org/abs/2609.19123), *with Fan Chang, Miao Liu*
 - [Solution of uniform Turán’s Tetrahedron Problem](https://arxiv.org/abs/2609.08336), *with Bartłomiej Kielak, Daniel Kráľ, Ander Lamaison, Xichao Shu, Zhuo Wu*
 - [The Erdős–Gallai bound for consecutive even cycle lengths](https://arxiv.org/abs/2608.27404), *with Yaobin Chen, Xia Wang, Xin Wei, Fan Yang*
