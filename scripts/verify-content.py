@@ -16,6 +16,7 @@ class Content(HTMLParser):
         self.destinations = []
         self.lists = []
         self.list_stack = []
+        self.reversed_lists = []
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
         if tag == 'div':
@@ -30,6 +31,7 @@ class Content(HTMLParser):
         if tag in ('ul', 'ol'):
             self.lists.append([tag, attrs.get('start', '1'), 0])
             self.list_stack.append(self.lists[-1])
+            if tag == 'ol' and 'reversed' in attrs: self.reversed_lists.append(self.lists[-1])
         if tag == 'li' and self.list_stack: self.list_stack[-1][2] += 1
     def handle_endtag(self, tag):
         if not self.active: return
@@ -55,6 +57,13 @@ for source in sorted((root / 'migration' / 'content-html').glob('*.html')):
         assert normal(old.text) == normal(new.text), f'Text changed: {slug}'
         assert old.links == new.links, f'Links changed: {slug}'
         assert old.lists == new.lists, f'List numbering changed: {slug}'
+    if slug == 'publications':
+        ordered = [item for item in new.lists if item[0] == 'ol']
+        assert ordered and ordered == new.reversed_lists, 'Publication lists must count down'
+        remaining = sum(count for _, _, count in ordered)
+        for _, start, count in ordered:
+            assert (count if start == '1' else int(start)) == remaining, 'Publication numbers must run consecutively down to 1'
+            remaining -= count
     for url in new.destinations:
         parsed = urlsplit(url)
         if parsed.scheme or parsed.netloc or not parsed.path: continue

@@ -32,6 +32,8 @@ The `+++` block at the top of each page contains its title. Below that, use Mark
    Journal name, 2027.
 ```
 
+On Publications, the numbered groups count down from the newest entry to 1. Keep the numbering continuous across sections; a new preprint goes in Publications only unless Hong explicitly selects it for the home page.
+
 Shared typography and colors are in `static/style.css`. Layouts are in `layouts/`, and navigation, contact information, and the site address are in `hugo.toml`. No external theme, Node.js, Ruby, or Python build framework is required.
 
 ## Papers, lecture notes, and portrait
