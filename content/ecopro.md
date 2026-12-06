@@ -25,4 +25,4 @@ One of the most rewarding parts of ECOPRO was seeing young researchers start col
 
 ECOPRO organized summer and winter schools and workshops for early-career researchers. In August 2026, I chaired the organizing committee for the inaugural [ASIACOMB](https://asiacomb.com/), held in Daejeon on August 24–28. The program included [nine plenary talks, 145 contributed talks and six posters](/ecopro/asiacomb-2026/), as well as the Asian Prize for Combinatorics lecture.
 
-The [IBS group website](/ecopro/archive/) has the original announcements and event material. See the [recordings](/ecopro/videos/) for conference talks, seminars and courses.
+See the [archived IBS group overview](/ecopro/archive/) for the original introduction. See the [recordings](/ecopro/videos/) for conference talks, seminars and courses.

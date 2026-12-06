@@ -9,5 +9,3 @@ Source: publicly available ECOPRO course and group pages on the IBS server. Word
 - `https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/03/fall21-tab.pdf`
 - `https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/03/fall32-tab.pdf`
 - `https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/03/topic-comb-lecture14.pdf`
-- `https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/06/Disc-Geom14.pdf`
-- `https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/11/Lecture-12.pdf`
