@@ -3,9 +3,13 @@
     {{ if .IsHome }}
       <h1 class="home-brand">
         <a class="brand" href="{{ site.Home.RelPermalink }}">{{ site.Params.name }} <span lang="zh">{{ site.Params.chineseName }}</span></a>
+        <span class="brand-role">Mathematician</span>
       </h1>
     {{ else }}
-      <a class="brand" href="{{ site.Home.RelPermalink }}">{{ site.Params.name }} <span lang="zh">{{ site.Params.chineseName }}</span></a>
+      <div class="brand-heading">
+        <a class="brand" href="{{ site.Home.RelPermalink }}">{{ site.Params.name }} <span lang="zh">{{ site.Params.chineseName }}</span></a>
+        <span class="brand-role">Mathematician</span>
+      </div>
     {{ end }}
     <nav aria-label="Main navigation">
       {{ range site.Menus.main }}
