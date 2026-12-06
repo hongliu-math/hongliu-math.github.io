@@ -2,8 +2,8 @@
 title = 'Talks'
 +++
 
+- Plenary talk at the International Congress of Chinese Mathematicians (ICCM), Shanghai, China, Jan 2026
 - 2025 plenary talk at EUROCOMB, Hungary, Aug 2025
-- 2025 ICBS International Congress of Basic Science, China, Jul 2025
 - 2024 9th European Congress of Mathematics, Spain, Jul 2024
 - 2024 SoCG Symposium on Computational Geometry, Greece, Jun 2024
 - 2022 annual spring meeting of the Korean Mathematical Society, Apr 2022
