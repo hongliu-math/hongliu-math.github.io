@@ -7,7 +7,7 @@ disableKinds = ['taxonomy', 'term', 'RSS']
   description = 'Hong Liu, mathematician at the Academy of Mathematics and Systems Science, Chinese Academy of Sciences. Research, publications, ECOPRO, and teaching.'
   name = 'Hong Liu'
   chineseName = '刘鸿'
-  email = 'hongliu@ibs.re.kr'
+  email = 'liuhong@amss.ac.cn'
   affiliation = 'Academy of Mathematics and Systems Science · Chinese Academy of Sciences'
   groupURL = 'https://www.ibs.re.kr/ecopro/'
 
