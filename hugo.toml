@@ -12,27 +12,27 @@ disableKinds = ['taxonomy', 'term', 'RSS']
   groupURL = 'https://www.ibs.re.kr/ecopro/'
 
 [[menus.main]]
-  name = 'Home'
+  name = '主页/Home'
   pageRef = '/'
   weight = 10
 [[menus.main]]
-  name = 'Coauthors'
+  name = '合作者/Coauthors'
   pageRef = '/coauthors'
   weight = 20
 [[menus.main]]
-  name = 'Publications'
+  name = '论文/Publications'
   pageRef = '/publications'
   weight = 30
 [[menus.main]]
-  name = 'Students & Postdocs'
+  name = '学生与博士后/Students & Postdocs'
   pageRef = '/students-postdocs'
   weight = 40
 [[menus.main]]
-  name = 'Talks'
+  name = '报告/Talks'
   pageRef = '/talks'
   weight = 50
 [[menus.main]]
-  name = 'Teaching'
+  name = '教学/Teaching'
   pageRef = '/teaching'
   weight = 60
 
