@@ -108,130 +108,130 @@ reverse_bibliography = true
 
 72. [Geometric constructions for Ramsey-Turán theory](/assets/61614b24-RT-Mar18-2021.pdf),  
     *with Christian Reiher, Maryam Sharifzadeh, Katherine Staden*  
-    Journal of the European Mathematical Society, **28**(1) (2026), 79–112. <https://doi.org/10.4171/JEMS/1712>
+    Journal of the European Mathematical Society, **28**(1) (2026), 79–112.
 71. [Set families: restricted distances via restricted intersections](https://arxiv.org/abs/2504.12296),  
     *with Zichao Dong, Jun Gao, Minghui Ouyang, Qiang Zhou*  
-    Mathematical Proceedings of the Cambridge Philosophical Society, **181**(2) (2026), 1001–1020. <https://doi.org/10.1017/S0305004126101984>
+    Mathematical Proceedings of the Cambridge Philosophical Society, **181**(2) (2026), 1001–1020.
 70. [More on Nosal’s spectral theorem: Books and 4-cycles](https://arxiv.org/abs/2508.14366),  
     *with Yongtao Li, Shengtong Zhang*  
-    Journal of Combinatorial Theory, Series B, **179** (2026), 219–249. <https://doi.org/10.1016/j.jctb.2026.03.005>
+    Journal of Combinatorial Theory, Series B, **179** (2026), 219–249.
 69. [Separating hypergraph Turán densities](https://arxiv.org/abs/2410.08921),  
     *with Bjarne Schülke, Shuaichao Wang, Haotian Yang, Yixiao Zhang*  
-    Bulletin of the London Mathematical Society, **58**(1) (2026), e70195. <https://doi.org/10.1112/blms.70195>
+    Bulletin of the London Mathematical Society, **58**(1) (2026), e70195.
 68. [Extremal density for subdivisions with length or sparsity constraints](https://arxiv.org/abs/2401.15403),  
     *with Jaehoon Kim, Yantao Tang, Guanghui Wang, Donglei Yang, Fan Yang*  
-    Journal of Combinatorial Theory, Series B, **177** (2026), 67–104. <https://doi.org/10.1016/j.jctb.2025.11.001>
+    Journal of Combinatorial Theory, Series B, **177** (2026), 67–104.
 67. [Isodiametric inequality for vector spaces](https://arxiv.org/abs/2503.19239), 10 pages.  
     *with Jiaqi Liao, Guiying Yan*  
-    SIAM Journal on Discrete Mathematics, **40**(2) (2026), 602–611. <https://doi.org/10.1137/25M175144X>
+    SIAM Journal on Discrete Mathematics, **40**(2) (2026), 602–611.
 66. [Clique density vs blowups](https://arxiv.org/abs/2410.07098),  
     *with Domagoj Bradač, Zhuo Wu, Zixiang Xu*  
-    Combinatorics, Probability and Computing, **35**(3) (2026), 294–315. <https://doi.org/10.1017/S0963548325100333>
+    Combinatorics, Probability and Computing, **35**(3) (2026), 294–315.
 65. [Sidorenko’s conjecture for subdivisions and theta substitutions](https://arxiv.org/abs/2408.03491),  
     *with Seonghyuk Im, Ruonan Li*  
-    Combinatorics, Probability and Computing, **35**(2) (2026), 269–279. <https://doi.org/10.1017/S0963548325100242>
+    Combinatorics, Probability and Computing, **35**(2) (2026), 269–279.
 64. [On the order of intersecting hypergraphs](https://arxiv.org/abs/2504.05162),  
     *with Stijn Cambie, Jaehoon Kim, Hyunwoo Lee, Tuan Tran*  
-    SIAM Journal on Discrete Mathematics, **40**(3) (2026), 1252–1265. <https://doi.org/10.1137/25M1759045>
+    SIAM Journal on Discrete Mathematics, **40**(3) (2026), 1252–1265.
 
 ## 2025
 
 63. [New lower bounds on kissing numbers and spherical codes in high dimensions](/assets/8995726f-packing-kissing_v6.pdf),  
     *with Irene Gil Fernández, Jaehoon Kim, Oleg Pikhurko*  
-    American Journal of Mathematics, **147**(4) (2025), 901–925. <https://doi.org/10.1353/ajm.2025.a966288>
+    American Journal of Mathematics, **147**(4) (2025), 901–925.
 62. [Bipartite Turán problems via graph gluing](https://arxiv.org/abs/2501.12953),  
     *with Zichao Dong, Jun Gao*  
-    Bulletin of the London Mathematical Society, **57**(12) (2025), 3783–3796. <https://doi.org/10.1112/blms.70243>
+    Bulletin of the London Mathematical Society, **57**(12) (2025), 3783–3796.
 61. [On $3$-graphs with vanishing codegree Turán density](/assets/bf4cabc7-Vanishing-Codegree-Turan-merged.pdf),  
     *with Laihao Ding, Ander Lamaison*, *Shuaichao Wang, Haotian Yang*  
-    Journal of the London Mathematical Society, **112**(3) (2025), e70281. <https://doi.org/10.1112/jlms.70281>
+    Journal of the London Mathematical Society, **112**(3) (2025), e70281.
 60. [Generalized Ramsey-Turán density for cliques](https://arxiv.org/abs/2403.12919),  
     *with Jun Gao, Suyun Jiang, Maya Sankar*  
-    Forum of Mathematics, Sigma, **13** (2025), e78. <https://doi.org/10.1017/fms.2025.29>
+    Forum of Mathematics, Sigma, **13** (2025), e78.
 59. [Extremal number of graphs from geometric shapes](https://arxiv.org/abs/2303.13380),  
     *with Jun Gao, Oliver Janzer, Zixiang Xu*  
-    Israel Journal of Mathematics **269**(2) (2025), 761–799. <https://doi.org/10.1007/s11856-025-2820-4>
+    Israel Journal of Mathematics **269**(2) (2025), 761–799.
 58. [New lower bound on ball packing density in high-dimensional hyperbolic spaces](https://arxiv.org/abs/2405.07818),  
     *with Irene Gil Fernández, Jaehoon Kim, Oleg Pikhurko*  
-    International Mathematics Research Notices, **2025**(2) (2025), rnae282. <https://doi.org/10.1093/imrn/rnae282>
+    International Mathematics Research Notices, **2025**(2) (2025), rnae282.
 57. [Crux, space constraints and subdivisions](https://arxiv.org/abs/2207.06653),  
     *with Seonghyuk Im, Jaehoon Kim, Younjin Kim*  
-    Journal of Combinatorial Theory, Series B, 170 (2025) 82-127. <https://doi.org/10.1016/j.jctb.2024.08.005>
+    Journal of Combinatorial Theory, Series B, 170 (2025) 82-127.
 56. [Piercing independent sets in graphs without large induced matching](https://arxiv.org/abs/2403.19737),  
     *with Jiangdong Ai, Zixiang Xu, Qiang Zhou*  
-    Electronic Journal of Combinatorics, 32 (1), (2025), P1-10, 4 pages. <https://doi.org/10.37236/13469>
+    Electronic Journal of Combinatorics, 32 (1), (2025), P1-10, 4 pages.
 55. [Erdős distinct subset sums problem in a modular setting](https://arxiv.org/abs/2308.03748),  
     *with Stijn Cambie, Jun Gao, Younjin Kim*  
-    Acta Arithmetica, 217 (2025), 295-307. <https://doi.org/10.4064/aa231107-13-9>
+    Acta Arithmetica, 217 (2025), 295-307.
 
 ## 2024
 
 54. [How connectivity affects the extremal number of trees](https://arxiv.org/abs/2303.10400),  
     with *Suyun Jiang, Nika Salia*  
-    Journal of Combinatorial Theory, Series B, 167 (2024) 1–14. <https://doi.org/10.1016/j.jctb.2024.02.001>
+    Journal of Combinatorial Theory, Series B, 167 (2024) 1–14.
 53. [Rainbow cycles in properly edge-colored graphs](https://arxiv.org/abs/2211.03291),  
     *with Jaehoon Kim, Joonkyung Lee, Tuan Tran*  
-    Combinatorica, 44, 909–919 (2024). <https://doi.org/10.1007/s00493-024-00101-7>
+    Combinatorica, 44, 909–919 (2024).
 52. [Many Hamiltonian subsets in large graphs with given density](https://arxiv.org/abs/2301.07467),  
     *with Stijn Cambie, Jun Gao*  
-    Combinatorics, Probability and Computing, 2024; 33(1):110-120. <https://doi.org/10.1017/S0963548323000317>
+    Combinatorics, Probability and Computing, 2024; 33(1):110-120.
 51. [On a rainbow extremal problem for color-critical graphs](https://arxiv.org/abs/2204.02575),   
     with *Debsoumya Chakraborti, Jaehoon Kim, Hyunwoo Lee, Jaehyeon Seo*  
-    Random Structures and Algorithms, 64 (2024), 460–489. <https://doi.org/10.1002/rsa.21189>
+    Random Structures and Algorithms, 64 (2024), 460–489.
 
 ## 2023
 
 50. [A solution to Erdős and Hajnal’s odd cycle problem](/assets/aa54bb9c-oddcycleproblem.pdf),   
     *with Richard Montgomery*  
-    Journal of the American Mathematical Society, 36 (2023), 1191-1234. <https://doi.org/10.1090/jams/1018>
+    Journal of the American Mathematical Society, 36 (2023), 1191-1234.
 49. [Stability from graph symmetrisation arguments with applications to inducibility](/assets/8e211c5f-Symm-2020-18Dec.pdf),   
     *with Oleg Pikhurko, Maryam Sharifzadeh, Katherine Staden*  
-    Journal of the London Mathematical Society, 108: 1121-1162, 2023. <https://doi.org/10.1112/jlms.12777>
+    Journal of the London Mathematical Society, 108: 1121-1162, 2023.
 48. [Stability through non-shadows](https://arxiv.org/abs/2212.07821),   
     *with Jun Gao, Zixiang Xu*  
-    Combinatorica, 43, 1125–1137 (2023). <https://doi.org/10.1007/s00493-023-00053-4>
+    Combinatorica, 43, 1125–1137 (2023).
 47. [How to build a pillar: a proof of Thomassen’s conjecture](/assets/47901f18-Thomassen_conj-final.pdf),   
     *with Irene Gil Fernández*  
-    Journal of Combinatorial Theory, Series B, 162 (2023) 13–33. <https://doi.org/10.1016/j.jctb.2023.04.004>
-46. [Fractional Helly theorem for Cartesian products of convex sets](https://doi.org/10.1007/s00454-022-00468-8),   
+    Journal of Combinatorial Theory, Series B, 162 (2023) 13–33.
+46. [Fractional Helly theorem for Cartesian products of convex sets](https://arxiv.org/abs/2108.09962),   
     *with Debsoumya Chakraborti, Jaehoon Kim, Jinha Kim, Minki Kim*  
-    Discrete & Computational Geometry, 70, 1632–1651, (2023). <https://doi.org/10.1007/s00454-022-00468-8>
+    Discrete & Computational Geometry, 70, 1632–1651, (2023).
 45. [Exponential decay of intersection volume with applications on list–decodability and Gilbert–Varshamov type bound](/assets/020dcf42-decay-intersection.pdf),   
     *with Jaehoon Kim, Tuan Tran*  
-    IEEE Transactions on Information Theory, vol. 69, no. 5, pp. 2841-2854, 2023. <https://doi.org/10.1109/TIT.2022.3232241>
+    IEEE Transactions on Information Theory, vol. 69, no. 5, pp. 2841-2854, 2023.
 44. [Disjoint isomorphic balanced clique subdivisions](https://arxiv.org/abs/2204.12465),   
     *with Irene Gil Fernández, Joseph Hyde, Oleg Pikhurko, Zhuo Wu*  
-    Journal of Combinatorial Theory, Series B, 161 (2023) 417–436. <https://doi.org/10.1016/j.jctb.2023.03.002>
+    Journal of Combinatorial Theory, Series B, 161 (2023) 417–436.
 43. [A proof of Frankl’s conjecture on cross-union families](/assets/89483c3b-frankl-arith-mean1.pdf),   
     *with Stijn Cambie, Jaehoon Kim, Tuan Tran*  
-    Combinatorial Theory, 3 (2), 2023, #9. <https://doi.org/10.5070/C63261987>
+    Combinatorial Theory, 3 (2), 2023, #9.
 42. [Ramsey numbers of cycles versus general graphs](/assets/b0147961-Cycle-Ramsey.pdf),   
     *with John Haslegrave, Joseph Hyde, Jaehoon Kim*  
-    Forum of Mathematics, Sigma, 11:e10 1–18, 2023. <https://doi.org/10.1017/fms.2023.6>
+    Forum of Mathematics, Sigma, 11:e10 1–18, 2023.
 41. [Shape of the asymptotic maximum sum-free sets in integer lattice grids](/assets/3520a3a3-2dim-SF.pdf),   
     *with Guanghui Wang, Laurence Wilkies, Donglei Yang*  
-    European Journal of Combinatorics, Volume 107, 103614, 2023. <https://doi.org/10.1016/j.ejc.2022.103614>
+    European Journal of Combinatorics, Volume 107, 103614, 2023.
 
 ## 2022
 
-40. [Extremal density for sparse minors and subdivisions](https://doi.org/10.1093/imrn/rnab154),   
+40. [Extremal density for sparse minors and subdivisions](https://arxiv.org/abs/2012.02159),   
     *with John Haslegrave, Jaehoon Kim*  
-    International Mathematics Research Notices, Volume 2022, Issue 20, 15505–15548. <https://doi.org/10.1093/imrn/rnab154>
-39. [Nested cycles with no geometric crossings](https://doi.org/10.1090/bproc/107),   
+    International Mathematics Research Notices, Volume 2022, Issue 20, 15505–15548.
+39. [Nested cycles with no geometric crossings](https://arxiv.org/abs/2104.04810),   
     *with Irene Gil Fernández, Jaehoon Kim, Younjin Kim*  
-    Proceedings of the American Mathematical Society, Series B, Volumn 9 (2022), 22-32. <https://doi.org/10.1090/bproc/107>
+    Proceedings of the American Mathematical Society, Series B, Volumn 9 (2022), 22-32.
 38. [Polynomial Schur’s theorem](/assets/ea75a0d7-poly-Schur-revised.pdf),   
     *with Péter Pál Pach, Csaba Sándor*  
-    Combinatorica, 42, 1357–1384 (2022). <https://doi.org/10.1007/s00493-021-4815-z>
+    Combinatorica, 42, 1357–1384 (2022).
 37. [Crux and long cycles in graphs](/assets/cfd1f02e-cycle-expander-July4.pdf),  
     *with John Haslegrave, Jie Hu, Jaehoon Kim, Bingyu Luan, Guanghui Wang*  
-    SIAM Journal on Discrete Mathematics, Volume 36, Issue 4, 2022. <https://doi.org/10.1137/21M143488X>
+    SIAM Journal on Discrete Mathematics, Volume 36, Issue 4, 2022.
 36. [Clique immersion in graphs without fixed bipartite graph](/assets/66cf6e0a-immersions-Sep04.pdf),   
     *with Guanghui Wang, Donglei Yang*  
-    Journal of Combinatorial Theory, Series B, Volume 157, 346-365, 2022. <https://doi.org/10.1016/j.jctb.2022.07.008>
+    Journal of Combinatorial Theory, Series B, Volume 157, 346-365, 2022.
 35. [Well-mixing vertices and almost expanders](/assets/b53d8996-mixing-expander.pdf),  
     *with Debsoumya Chakraborti, Jaehoon Kim, Jinha Kim, Minki Kim*  
-    Proceedings of the American Mathematical Society, 150, 5097-5110, 2022. <https://doi.org/10.1090/proc/16090>
+    Proceedings of the American Mathematical Society, 150, 5097-5110, 2022.
 
 ## 2021
 
