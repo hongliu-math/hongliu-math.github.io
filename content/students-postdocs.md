@@ -50,9 +50,9 @@ title = 'Students & Postdocs'
 - [Younjin Kim](https://sites.google.com/site/younjinkimsite/) 2023-2024 ➜ POSTECH, assistant professor
 - [Felix Christian Clemen](https://sites.google.com/view/felix-christian-clemen/) 2024-2024 ➜ Univ. Victoria, PIMS Postdoctoral Fellow
 - [Minho Cho](https://sites.google.com/view/minhocho-math/home) 2023-2025 ➜ KIAS, postdoc
-- [Jun Gao](https://www.ibs.re.kr/ecopro/jungao/) 高峻 2022-2025 ➜ Warwick, postdoc ➜ CAS, associate professor
+- [Jun Gao](/ecopro/people/jun-gao/) 高峻 2022-2025 ➜ Warwick, postdoc ➜ CAS, associate professor
 - [Ander Lamaison](https://sites.google.com/view/ander-lamaison) 2024-2025 ➜ Universidad Pública de Navarra, assistant professor
-- [Zixiang Xu](https://www.ibs.re.kr/ecopro/zixiangxu/) 徐子翔 2022-2026 ➜ Zhejiang Univ, associate professor
+- [Zixiang Xu](/ecopro/people/zixiang-xu/) 徐子翔 2022-2026 ➜ Zhejiang Univ, associate professor
 
 ## Former visiting students
 

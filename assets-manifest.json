@@ -608,5 +608,754 @@
     "url": "https://www.ibs.re.kr/ecopro/hongliu/wp-content/uploads/sites/3/2022/03/IMG_8164-scaled-e1648732859455-1024x934.jpg",
     "path": "assets/hong-liu.jpg",
     "sha256": "146152d65fc7cf751b657f35ddc3cb39a94b0a41c7c067c661839d904245d276"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/04/ECOPRO-online-course-2022-spring-scaled.jpeg",
+    "path": "assets/ibs-archive/2022/04/ECOPRO-online-course-2022-spring-scaled.jpeg",
+    "sha256": "c27252eeacb21c16b46b285932652d7186f71b5a6d5c20d7bdb5fcd1c949657d"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/05/Disc-Geom1.pdf",
+    "path": "assets/ibs-archive/2022/05/Disc-Geom1.pdf",
+    "sha256": "c4a68eeb5a7669ad9c056ac7dcdd0d7aa31f8abf3097a6947abff4f8a27cc8fa",
+    "fallback": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/05/Disc-Geom1.pdf?download=1"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/05/Disc-Geom2.pdf",
+    "path": "assets/ibs-archive/2022/05/Disc-Geom2.pdf",
+    "sha256": "7f306c22a57aea4df99b8cf03f77456b5ca77b85c3332c5b15197d0040fa5342"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/05/Disc-Geom3.pdf",
+    "path": "assets/ibs-archive/2022/05/Disc-Geom3.pdf",
+    "sha256": "e831dfd3170bc2b9fbc19d7c62e167e405c071e3d987fd44fc1d05d519a923bf",
+    "fallback": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/05/Disc-Geom3.pdf?archive=20261206"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/05/Disc-Geom4.pdf",
+    "path": "assets/ibs-archive/2022/05/Disc-Geom4.pdf",
+    "sha256": "7d5abc6b5bba9d9798e49b22b54fef7408802f76f982bba68d76d194dd8f518f",
+    "fallback": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/05/Disc-Geom4.pdf?download=1"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/05/Disc-Geom5.pdf",
+    "path": "assets/ibs-archive/2022/05/Disc-Geom5.pdf",
+    "sha256": "12ee35cf3364ea44ffdd4c474d68a7261080a19dc9b791114944bd95185e1ad4"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/05/Disc-Geom6.pdf",
+    "path": "assets/ibs-archive/2022/05/Disc-Geom6.pdf",
+    "sha256": "03ab204795a03871eba721119bcec42bec2fe82dfb73ce03c093b94d19234850"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/05/Disc-Geom7.pdf",
+    "path": "assets/ibs-archive/2022/05/Disc-Geom7.pdf",
+    "sha256": "cc49ad9ae09e1b400cf7179c08b0576f8eb0f3f261cc15c692faa72ac71e1f4b"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/05/Disc-Geom8.pdf",
+    "path": "assets/ibs-archive/2022/05/Disc-Geom8.pdf",
+    "sha256": "8eb9abb406bb15f5cbf9f3845c421087c7d17dc6d2ea42036bb0a73b9f0fc212"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/06/Disc-Geom10.pdf",
+    "path": "assets/ibs-archive/2022/06/Disc-Geom10.pdf",
+    "sha256": "71db389568fbade5e1905c04d321942c9ef399fc77f1d0a165f26ad6e5bfc89d"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/06/Disc-Geom11.pdf",
+    "path": "assets/ibs-archive/2022/06/Disc-Geom11.pdf",
+    "sha256": "bf93abd069641b4b57ae44e7f21f787b9016e25848526d75811bac3dbcc0bc01"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/06/Disc-Geom12.pdf",
+    "path": "assets/ibs-archive/2022/06/Disc-Geom12.pdf",
+    "sha256": "3494d07c5b918b974ecef12f958e3baefa7ce464bfed2c10e6fa1ed872913a0e"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/06/Disc-Geom13.pdf",
+    "path": "assets/ibs-archive/2022/06/Disc-Geom13.pdf",
+    "sha256": "f586e073a5754219fe2f1007542b1e1f6b1e8cc2fce61f655b4c41e09cac34bf"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/06/Disc-Geom15.pdf",
+    "path": "assets/ibs-archive/2022/06/Disc-Geom15.pdf",
+    "sha256": "52d1db4e9d06d595d1807cd47b74f5ac548ff4e6883862b2675f629503782e73"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/06/Disc-Geom9.pdf",
+    "path": "assets/ibs-archive/2022/06/Disc-Geom9.pdf",
+    "sha256": "fad218b2b228a93769ee67972d14a2a8d9d6676df151963ce750c7d89e763b96"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/07/Disc-Geom16.pdf",
+    "path": "assets/ibs-archive/2022/07/Disc-Geom16.pdf",
+    "sha256": "48cd8ea75277bf645908708d0c5b09975a4458c8459d53ca4d937775792523bb"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/07/Disc-Geom17.pdf",
+    "path": "assets/ibs-archive/2022/07/Disc-Geom17.pdf",
+    "sha256": "7cc31f3fea3fbb1418bb32202a1531c696d375828cab5c00f98b511244a1c74c"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/07/Disc-Geom18.pdf",
+    "path": "assets/ibs-archive/2022/07/Disc-Geom18.pdf",
+    "sha256": "cbb54ef25426a1922a5c24d003fadf75b8fa9b8824a2e750be9906e077ff1c9e"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/07/Disc-Geom19.pdf",
+    "path": "assets/ibs-archive/2022/07/Disc-Geom19.pdf",
+    "sha256": "8ca1d0cb4ec10778a7cc4479fd86555723459d9f541c98de72090bb4929b2430"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/07/convexity-diagram.jpg",
+    "path": "assets/ibs-archive/2022/07/convexity-diagram.jpg",
+    "sha256": "2c756f02f74885f9417430fa47e3649bdf3a17e98d4c44caf03ef497bbb4a651"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/07/summer-school-2022.png",
+    "path": "assets/ibs-archive/2022/07/summer-school-2022.png",
+    "sha256": "3ffa20907653e4a85f0e6aabf931b1a3ebe46a4c6c16be81df0feb892f870b2d"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/08/Conv-sp1.pdf",
+    "path": "assets/ibs-archive/2022/08/Conv-sp1.pdf",
+    "sha256": "0be29f07a6b2091d1177bc32640963e7f3750f7861a7b72a3204b045e3a7fa77"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/08/Conv-sp2.pdf",
+    "path": "assets/ibs-archive/2022/08/Conv-sp2.pdf",
+    "sha256": "e8bafb04ef7264191fde5e4409407dd5122af79e0b40e219a2a2ea4e2e4e5569"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/08/Conv-sp3.pdf",
+    "path": "assets/ibs-archive/2022/08/Conv-sp3.pdf",
+    "sha256": "3dba4a49495fb45984a0459d654648d3ea5647c0fced79522ee487da71e5ce0f"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/08/Conv-sp4.pdf",
+    "path": "assets/ibs-archive/2022/08/Conv-sp4.pdf",
+    "sha256": "4196c7dd567f775f4872c7264e565e3f83f03731cea6e6cc6575475158b1b9ba"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/08/Conv-sp5.pdf",
+    "path": "assets/ibs-archive/2022/08/Conv-sp5.pdf",
+    "sha256": "bb96297933db9781b3db185aae829f1be0a2b3d5205e9679b2cd0592b73bc297"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/08/Conv-sp6.pdf",
+    "path": "assets/ibs-archive/2022/08/Conv-sp6.pdf",
+    "sha256": "2106a4ed70a64f305cfe08b15ce8240ef320676b7c82fb0ea9a52a74a5e14cf9"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/08/Expander2-JaehoonKim.pdf",
+    "path": "assets/ibs-archive/2022/08/Expander2-JaehoonKim.pdf",
+    "sha256": "e14fdb961e959008e968c8358b8cd64da5763df2073f51f48387955c85992420"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/08/Topological-Combinatorics-4.pdf",
+    "path": "assets/ibs-archive/2022/08/Topological-Combinatorics-4.pdf",
+    "sha256": "1dde776f0b6ee6c00c9a13e8a1aa3ef2cdcbff82b9e4445493c123be82219013"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/08/conv-sp2022.jpg",
+    "path": "assets/ibs-archive/2022/08/conv-sp2022.jpg",
+    "sha256": "8ef8986fe7b8491023f6f1aa959da6944dfa574b847cfa7c31bb21a256ada154"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/08/interlacing.jpg",
+    "path": "assets/ibs-archive/2022/08/interlacing.jpg",
+    "sha256": "1ca97bc596777a92f614bb5964e6a05f77ee8b2a3a914db187426152ab76b93d"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/08/lecturenote1_jinhakim.pdf",
+    "path": "assets/ibs-archive/2022/08/lecturenote1_jinhakim.pdf",
+    "sha256": "32fc6678ea711c2de2158a20783ffd614dbfb0ab08101bce7183b1de03aadb93"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/08/lecturenote2_jinhakim.pdf",
+    "path": "assets/ibs-archive/2022/08/lecturenote2_jinhakim.pdf",
+    "sha256": "2694a2ad8ea45e321a6a005fc981c07643decc6a5cbd311f422be3ca074c5d5a"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/08/lecturenote2_minkikim.pdf",
+    "path": "assets/ibs-archive/2022/08/lecturenote2_minkikim.pdf",
+    "sha256": "f97cdd091de7f37d7fedc23fdc116b3ddab12c87812ad8db9e116851574a323b"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/08/lecturenote3_jinhakim.pdf",
+    "path": "assets/ibs-archive/2022/08/lecturenote3_jinhakim.pdf",
+    "sha256": "ba0a92a8946e9ede1119bedaa27395c311a05f8939d17fbd0264bc1ceb3c6a52"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/08/lecturenote3_minkikim.pdf",
+    "path": "assets/ibs-archive/2022/08/lecturenote3_minkikim.pdf",
+    "sha256": "c8dbceb5582b519cb6f4765fb82db131d8200c6092d42ca6478209bbee2db281"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/08/top-comb-1024x544.png",
+    "path": "assets/ibs-archive/2022/08/top-comb-1024x544.png",
+    "sha256": "a7575e37a4b07ab17b8fa2e5643d819fbe6870bd384eaaa06390824381716827"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/08/top-comb2022.jpg",
+    "path": "assets/ibs-archive/2022/08/top-comb2022.jpg",
+    "sha256": "b6707e6733f3f9daa109fa19d9a035b0821ba0b1bf8ac8d2e90fae6bdf53e1d9"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/09/Lecture-1.pdf",
+    "path": "assets/ibs-archive/2022/09/Lecture-1.pdf",
+    "sha256": "cc01191f6396e9a299c3cc5c67485bd9500688b847a0e9cc1d607c1c68091dc7"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/09/Lecture-2.pdf",
+    "path": "assets/ibs-archive/2022/09/Lecture-2.pdf",
+    "sha256": "7664fa76751ca16b554f6a9ab87ed89498e95c92093cb2930bf05613e3defacb"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/09/autumn2022-scaled.jpeg",
+    "path": "assets/ibs-archive/2022/09/autumn2022-scaled.jpeg",
+    "sha256": "148c3a48c54a5cc08391b11fed49b97fe0553633ed1e72f081a8375bd9cf1251"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/09/part1.png",
+    "path": "assets/ibs-archive/2022/09/part1.png",
+    "sha256": "f11ac753cacae08685a64da62dbc7827c01b14cd4c2f81422d90d8b4dc94aabb"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/10/Lecture-10.pdf",
+    "path": "assets/ibs-archive/2022/10/Lecture-10.pdf",
+    "sha256": "5163dd144adee998633cf4486778b356df187b3f8aa6d1b469bbfbc55d5a10e5"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/10/Lecture-11.pdf",
+    "path": "assets/ibs-archive/2022/10/Lecture-11.pdf",
+    "sha256": "e72e1dc393fbb699040f4666810834ddcd16b7ce6b58d69d8e23faf14b549209"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/10/Lecture-3.pdf",
+    "path": "assets/ibs-archive/2022/10/Lecture-3.pdf",
+    "sha256": "57d86c88b94c40ec3ed4d69eb38c6ff9e4e5fc78d81283bfbed143f7f109da12",
+    "fallback": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/10/Lecture-3.pdf?download=1"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/10/Lecture-4.pdf",
+    "path": "assets/ibs-archive/2022/10/Lecture-4.pdf",
+    "sha256": "3a4f2eeda93141ef724adb9cc54876199eeb427cf15314bc16e29e661ccab59b"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/10/Lecture-5.pdf",
+    "path": "assets/ibs-archive/2022/10/Lecture-5.pdf",
+    "sha256": "035083f38165b3ec09238b7410af08316e5b76a6f763f17e21184c531c1eeac5"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/10/Lecture-6.pdf",
+    "path": "assets/ibs-archive/2022/10/Lecture-6.pdf",
+    "sha256": "495caf8a044929bdabc6592a025cb51b3a7d4869ef6ef085f7164d1a9d6c8eef",
+    "fallback": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/10/Lecture-6.pdf?archive=20261206"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/10/Lecture-7.pdf",
+    "path": "assets/ibs-archive/2022/10/Lecture-7.pdf",
+    "sha256": "8dae10440031965a74a80171d08a8e94d3e51d4dc8e20cca6723f86495ac82e7"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/10/Lecture-8.pdf",
+    "path": "assets/ibs-archive/2022/10/Lecture-8.pdf",
+    "sha256": "e4068212eb49e4b2490cff3fb02d46d7a063dc93114dc0482ac391df731a6e27"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/10/Lecture-9.pdf",
+    "path": "assets/ibs-archive/2022/10/Lecture-9.pdf",
+    "sha256": "6a0fe67d3357dd12eaa5184e6e487b47c512e93a951659fac304415aa87a490e"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/11/Lecture-12.pdf",
+    "path": "assets/ibs-archive/2022/11/Lecture-12.pdf",
+    "sha256": "a08c9d0a34151eba2a9c1fb4d5a94b2f6c38fec4b8873ca0f1046f0c11bd2f96"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/11/Lecture-13.pdf",
+    "path": "assets/ibs-archive/2022/11/Lecture-13.pdf",
+    "sha256": "1e09d85cb667097bee473297fe522532f026a7cccfcd6e42c18e1f014fdab147"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/11/Lecture-14.pdf",
+    "path": "assets/ibs-archive/2022/11/Lecture-14.pdf",
+    "sha256": "0058c7464733e0a9f3d3d717d5c5af05c8374dd3bead93057e46015f626e56ee"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/11/Lecture-15.pdf",
+    "path": "assets/ibs-archive/2022/11/Lecture-15.pdf",
+    "sha256": "81508596a1584c6953ab699936030b8a085bcba619a3aa6e28bae02fd2462f41"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/11/Lecture-16.pdf",
+    "path": "assets/ibs-archive/2022/11/Lecture-16.pdf",
+    "sha256": "ddf2cfcbbaf4f73db1cd7779b0d68ddf61b9debc372c2e05e82348f44bd50d15"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/11/Lecture-17.pdf",
+    "path": "assets/ibs-archive/2022/11/Lecture-17.pdf",
+    "sha256": "00fdf138e5eb3b4d4409d6e3dd00f2ed8f19f95df5aaec423b2d74a574e259b6"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/11/Lecture-18.pdf",
+    "path": "assets/ibs-archive/2022/11/Lecture-18.pdf",
+    "sha256": "608704c746049987f91f02dc1e4fdd75b07e771ce56bfc36d17df6487b615852"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/11/Lecture-19.pdf",
+    "path": "assets/ibs-archive/2022/11/Lecture-19.pdf",
+    "sha256": "018c7d2fa10f11aa270907172a4d3babac6f5afb2793e73b4510d39dc9223b18"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/11/Lecture-20.pdf",
+    "path": "assets/ibs-archive/2022/11/Lecture-20.pdf",
+    "sha256": "77200e1c206ace2c00394b5a93175cca0ed58acae95cf51a42507b9b40ef8a5a"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/11/part2.png",
+    "path": "assets/ibs-archive/2022/11/part2.png",
+    "sha256": "6f5221040186d82de677bc2fa263208eda28a701e95739476ee9fc73c15e03e9"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/12/Lecture-21.pdf",
+    "path": "assets/ibs-archive/2022/12/Lecture-21.pdf",
+    "sha256": "e05a5ce68d3d0cccd014d7e16536c8c8ab36243e0f7d590c50fe7954df02b0c4"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/12/Lecture-22.pdf",
+    "path": "assets/ibs-archive/2022/12/Lecture-22.pdf",
+    "sha256": "26aff2b665b4c900e4005c4fbce8d7d3d6f3c22d8ebf56791effa6cc741524f4"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/12/Lecture-23.pdf",
+    "path": "assets/ibs-archive/2022/12/Lecture-23.pdf",
+    "sha256": "ee1412986135439492079a630f1e4aa4471fee9ed87c4fcb8ee693d9719449ad"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/12/Lecture-24.pdf",
+    "path": "assets/ibs-archive/2022/12/Lecture-24.pdf",
+    "sha256": "621dfd688ec30964c3d205ecaae6d0c156cdd440e0646baaf10962349868ba21"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/12/Lecture-25.pdf",
+    "path": "assets/ibs-archive/2022/12/Lecture-25.pdf",
+    "sha256": "3e669831fbfad516ab5419d4c2ca8d50c31fd3598a3ae68795cd4eafcc7d322d"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/12/Lecture-26.pdf",
+    "path": "assets/ibs-archive/2022/12/Lecture-26.pdf",
+    "sha256": "89f0acc16c2745e7c7386e66fa41e192bbff6d44d3f7b1c808f32fe679944588"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/12/Lecture-27.pdf",
+    "path": "assets/ibs-archive/2022/12/Lecture-27.pdf",
+    "sha256": "63fc3fa55fa32ef49a007da2d0554620f27701677c9febf9587c97e9d03d8256"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/12/Lecture-28.pdf",
+    "path": "assets/ibs-archive/2022/12/Lecture-28.pdf",
+    "sha256": "38e8e5bbf446dc53b1cbb800f02fe0775aec635d9d00b36fa858fd3234c49879"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/12/part3.png",
+    "path": "assets/ibs-archive/2022/12/part3.png",
+    "sha256": "f5f1f3a58db81c5a8032883fbdc82d6511f9c4ceea788ac483fbbb52c7c86d97"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2023/01/Lecture-29.pdf",
+    "path": "assets/ibs-archive/2023/01/Lecture-29.pdf",
+    "sha256": "0470d243431b592e41718a97b64052a76dac87d46d2cd94f22ca89bf0557ee23"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2023/01/Lecture-30.pdf",
+    "path": "assets/ibs-archive/2023/01/Lecture-30.pdf",
+    "sha256": "2677da4bd0cec752fb842f91cdb53072304fa68d42805fefbb901d4dbd228f40"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2023/01/Lecture-31.pdf",
+    "path": "assets/ibs-archive/2023/01/Lecture-31.pdf",
+    "sha256": "3a6f6ea04f0c0252519bcb9f91fac664adcec593ec7f734ac787ae14db8ed6f7"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2023/01/Lecture-32.pdf",
+    "path": "assets/ibs-archive/2023/01/Lecture-32.pdf",
+    "sha256": "28f38ba03d2f9692ce423f458bbffb529199cb30f967f64d2f31fdc8129e7453",
+    "fallback": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2023/01/Lecture-32.pdf?archive=20261206"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/02/spring2024course.jpg",
+    "path": "assets/ibs-archive/2024/02/spring2024course.jpg",
+    "sha256": "66c64c5a704833483b6966d087826712eef2ad60ddc80c10e493a06569452076"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/03/HW-1.pdf",
+    "path": "assets/ibs-archive/2024/03/HW-1.pdf",
+    "sha256": "2066ee006bd8953243be12166071e93c6e062c8e4d718bba9c9a224962ed4a81",
+    "fallback": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/03/HW-1.pdf?archive=20261206"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/03/HW-2.pdf",
+    "path": "assets/ibs-archive/2024/03/HW-2.pdf",
+    "sha256": "441a183da3ced13a99f8e519a12ffaf9299bb45e1eadcccff58970eadab24391",
+    "fallback": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/03/HW-2.pdf?download=1"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/03/Lecture-1.pdf",
+    "path": "assets/ibs-archive/2024/03/Lecture-1.pdf",
+    "sha256": "2f81bd35b4a7fe50c06b731645420bae62e15cb4f6cd464c8cb6c4da85f60734",
+    "fallback": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/03/Lecture-1.pdf?download=1"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/03/Lecture-2.pdf",
+    "path": "assets/ibs-archive/2024/03/Lecture-2.pdf",
+    "sha256": "0863441328115b68198b48ba2420318c5a136a73d09c0b6ae6bf9734569065cc",
+    "fallback": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/03/Lecture-2.pdf?archive=20261206"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/03/Lecture-3.pdf",
+    "path": "assets/ibs-archive/2024/03/Lecture-3.pdf",
+    "sha256": "697ab505aaec5c37a539cb0d9e203eff70e0f5bc802d9e357c14d6f28fc11204",
+    "fallback": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/03/Lecture-3.pdf?download=1"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/03/Lecture-4.pdf",
+    "path": "assets/ibs-archive/2024/03/Lecture-4.pdf",
+    "sha256": "da2aa40bfb77aa9c5c82ce59c8bbf73b85867b70826c74eb8a0594d15093f35f",
+    "fallback": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/03/Lecture-4.pdf?download=1"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/03/Lecture-5.pdf",
+    "path": "assets/ibs-archive/2024/03/Lecture-5.pdf",
+    "sha256": "27ac6432aa0622bb8cdfcb6ef1e229e4f2c4d014c60026818424074fdec2b31d"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/03/Lecture-6.pdf",
+    "path": "assets/ibs-archive/2024/03/Lecture-6.pdf",
+    "sha256": "e676173973d96d7ba6ef0ef87c056871be034e1e6601d8403b737da95d3d9bba"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/03/Lecture-7.pdf",
+    "path": "assets/ibs-archive/2024/03/Lecture-7.pdf",
+    "sha256": "938734c50e60b120ca8d2f2725fa0b1edd572765b326e02b57893b0501232145"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/03/Lecture-8.pdf",
+    "path": "assets/ibs-archive/2024/03/Lecture-8.pdf",
+    "sha256": "0bba0cbda1ac74f791e32b04bd42bcc3bb06de7b37f3e03d5f38af67cc10010f",
+    "fallback": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/03/Lecture-8.pdf?download=1"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/04/Lecture-10.pdf",
+    "path": "assets/ibs-archive/2024/04/Lecture-10.pdf",
+    "sha256": "b798206d6c82049dc454586406d50ce1c0113b3cb7247b4d1895f6500fa77aa7",
+    "fallback": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/04/Lecture-10.pdf?download=1"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/04/Lecture-11.pdf",
+    "path": "assets/ibs-archive/2024/04/Lecture-11.pdf",
+    "sha256": "dbda9e2b044fe894980851d8a0cbdfd4b9bbe954128e60036363eb04932d79c9"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/04/Lecture-12.pdf",
+    "path": "assets/ibs-archive/2024/04/Lecture-12.pdf",
+    "sha256": "46b18ee03ac7e896ad54bbe2199234f9befe9cad2a06ba4c1f4eb792058e7ccb"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/04/Lecture-13.pdf",
+    "path": "assets/ibs-archive/2024/04/Lecture-13.pdf",
+    "sha256": "e0b1dc6474ccd2876184ef8f14c18103bd015d2526e08aaec2b5a94da9f92937",
+    "fallback": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/04/Lecture-13.pdf?download=1"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/04/Lecture-14.pdf",
+    "path": "assets/ibs-archive/2024/04/Lecture-14.pdf",
+    "sha256": "6e3bfb9492f785459b04f2ab4cdbc6df1817752e445fc0134f4ec07bb0a32ee2",
+    "fallback": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/04/Lecture-14.pdf?download=1"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/04/Lecture-15.pdf",
+    "path": "assets/ibs-archive/2024/04/Lecture-15.pdf",
+    "sha256": "8e9d262340fb251700bf4ac32afcf384791b852aff2a727d2ce6f2f341a23980"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/04/Lecture-16.pdf",
+    "path": "assets/ibs-archive/2024/04/Lecture-16.pdf",
+    "sha256": "72cfd19f2917fead60ec977a5da47f9eab26e934082326303761f1b57c035ceb",
+    "fallback": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/04/Lecture-16.pdf?download=1"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/04/Lecture-17.pdf",
+    "path": "assets/ibs-archive/2024/04/Lecture-17.pdf",
+    "sha256": "1cd2582d1340eac9aa2f13b53683748a57317958c4ca749e3b2f88a38a4cf5a1"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/04/Lecture-9.pdf",
+    "path": "assets/ibs-archive/2024/04/Lecture-9.pdf",
+    "sha256": "4dc2a84fa3c5c8fba432259ed4a6554427101a9679cea9a86a1c78a19bce2fbe"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/04/intersection.png",
+    "path": "assets/ibs-archive/2024/04/intersection.png",
+    "sha256": "a4c1bd58e21f101b8174edbc90eb210022071cad0dcb51b2a683dec8226b44b2"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/04/turan-1.png",
+    "path": "assets/ibs-archive/2024/04/turan-1.png",
+    "sha256": "fd6dc14015b10eddc7b8aa6d9ecd24ed76ff02a0d07c5ba50d15f4359f2a4b52"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/05/HW-3.pdf",
+    "path": "assets/ibs-archive/2024/05/HW-3.pdf",
+    "sha256": "559b256511cf6199647eb673df7a18d4f4a31e10c0160b303c91d40d1926b047"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/05/Lecture-18.pdf",
+    "path": "assets/ibs-archive/2024/05/Lecture-18.pdf",
+    "sha256": "3d40726b7ec1864c8649efe4b985efdfdba6384adede006f249815d47f99eed4"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/05/Lecture-19.pdf",
+    "path": "assets/ibs-archive/2024/05/Lecture-19.pdf",
+    "sha256": "0902a9d2f04c5eee06c94cf19c5b3faf3e3d0b6dc6abf674f54f5f87fc41793e"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/05/Lecture-20.pdf",
+    "path": "assets/ibs-archive/2024/05/Lecture-20.pdf",
+    "sha256": "a83e56f3e28799c7e5856ae648ffb7961a57815a8e7cf97f058df2e066a7e4d1"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/05/Lecture-21.pdf",
+    "path": "assets/ibs-archive/2024/05/Lecture-21.pdf",
+    "sha256": "6b2f660259176f9dc6e1f14882f79d31f7aad4640905fa997d3fc1091f9e90d9",
+    "fallback": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/05/Lecture-21.pdf?download=1"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/05/Lecture-22.pdf",
+    "path": "assets/ibs-archive/2024/05/Lecture-22.pdf",
+    "sha256": "1491b182da555b1013472540770abf1a59badbeae85d08567b13e857ba1e7339",
+    "fallback": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/05/Lecture-22.pdf?download=1"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/05/Lecture-23.pdf",
+    "path": "assets/ibs-archive/2024/05/Lecture-23.pdf",
+    "sha256": "915e13ac7d3799fbaa66c331dc9d533ee1e80fb4281c2bdccb14188c27577b12"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/05/answer-sheet.pdf",
+    "path": "assets/ibs-archive/2024/05/answer-sheet.pdf",
+    "sha256": "7738ea8d9d6a581df8b98ef1ec15245f557816d4d686cfbaa746a6b2d71e93b2"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/06/Lecture-24.pdf",
+    "path": "assets/ibs-archive/2024/06/Lecture-24.pdf",
+    "sha256": "a18dde1ef03821e62c068415defa54eae720f416ba56c34cd3189ebcd5991ca7",
+    "fallback": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/06/Lecture-24.pdf?download=1"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/06/Lecture-25.pdf",
+    "path": "assets/ibs-archive/2024/06/Lecture-25.pdf",
+    "sha256": "ec01ff7cc60efaaaaee59b8ac170f1ae6fe4f42d13ae5c808e3a4c62ef2c613c"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/06/Lecture-26.pdf",
+    "path": "assets/ibs-archive/2024/06/Lecture-26.pdf",
+    "sha256": "ce001974837d69af70462b88d5857bffcd3765344e0a41b3e49254eb45159a52"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/06/Lecture-27.pdf",
+    "path": "assets/ibs-archive/2024/06/Lecture-27.pdf",
+    "sha256": "413b85d7f62dc98822398b58a37492cfd7b83f1a01e2fe3111e76f5ea31021e6"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/06/Lecture-28.pdf",
+    "path": "assets/ibs-archive/2024/06/Lecture-28.pdf",
+    "sha256": "c1d126eec65eeee293768cf97211961d97ec73ca9cf4b7cdcfda5be8205cccf4",
+    "fallback": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/06/Lecture-28.pdf?download=1"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/06/partition.png",
+    "path": "assets/ibs-archive/2024/06/partition.png",
+    "sha256": "ba444fbd827d230c06f103a7aac830cb87bd1e1bdd678dd8b5b39c84f08bda85"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/09/Autumn2024-scaled.jpg",
+    "path": "assets/ibs-archive/2024/09/Autumn2024-scaled.jpg",
+    "sha256": "d26a51e03914b5d696da1ac67ce1c3b20e3162dd268d079c8f19880d7e95c2d6"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/09/Lecture-1.pdf",
+    "path": "assets/ibs-archive/2024/09/Lecture-1.pdf",
+    "sha256": "a9ae86c55963e8fa4510370f7ed8080385238048a2d791c469262bff585a1428"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/09/Lecture-2.pdf",
+    "path": "assets/ibs-archive/2024/09/Lecture-2.pdf",
+    "sha256": "5c1e9896047013a79018e2b804205b5cc3605b0e59d8c406abe4212634e7a8d4",
+    "fallback": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/09/Lecture-2.pdf?download=1"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/10/Lecture-10.pdf",
+    "path": "assets/ibs-archive/2024/10/Lecture-10.pdf",
+    "sha256": "149117fac2345689f3b8d1f963e4508450f400252eac6b22e65d6db97fc29239"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/10/Lecture-3.pdf",
+    "path": "assets/ibs-archive/2024/10/Lecture-3.pdf",
+    "sha256": "a438ec7fd84ab88f9196c5fc12778170dc14b51f44970bddecc64b87083a36f5"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/10/Lecture-4.pdf",
+    "path": "assets/ibs-archive/2024/10/Lecture-4.pdf",
+    "sha256": "47d0a2eaee0e0ae296d6a49b19d54b0f7c9bf87abba2c75f043c541ced8292f0"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/10/Lecture-5.pdf",
+    "path": "assets/ibs-archive/2024/10/Lecture-5.pdf",
+    "sha256": "3b159a69c0ab9535194f1001f4d5d182b3377e78ed43b7f30d28531b66d556b1"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/10/Lecture-6.pdf",
+    "path": "assets/ibs-archive/2024/10/Lecture-6.pdf",
+    "sha256": "f703e1621cbe049324689cdc177e9911e4b9221978e425ab082d280549feebc7"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/10/Lecture-7.pdf",
+    "path": "assets/ibs-archive/2024/10/Lecture-7.pdf",
+    "sha256": "85be7ee550ca0f86f7fc094369aa0359b50f9a721a58e1fe5d4a271a3a25b541"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/10/Lecture-8.pdf",
+    "path": "assets/ibs-archive/2024/10/Lecture-8.pdf",
+    "sha256": "6df80a3ba66fe13bf2b196d510f1ecf19288885233097da938d0f41a4c21461e"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/10/Lecture-9.pdf",
+    "path": "assets/ibs-archive/2024/10/Lecture-9.pdf",
+    "sha256": "acccef1a60f77ced7e657a48f7a926c67756283f78267c7dc5cfa9f044d67a0a"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/11/Lecture-11.pdf",
+    "path": "assets/ibs-archive/2024/11/Lecture-11.pdf",
+    "sha256": "c6eec16fe328b4285224c4ba3ac0fe749e871477e3a0b76293a23e68a8b825e2",
+    "fallback": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/11/Lecture-11.pdf?download=1"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/11/Lecture-13.pdf",
+    "path": "assets/ibs-archive/2024/11/Lecture-13.pdf",
+    "sha256": "05e00058978b2bf654e1f6e9f1ad2655f373f25c560d67ce4280a227b8ba7e45"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/11/Lecture-14.pdf",
+    "path": "assets/ibs-archive/2024/11/Lecture-14.pdf",
+    "sha256": "9ee50eba5c5b4f165d9bd068b482afe1783f2e3ced8a7660f0cd4762a78e9865",
+    "fallback": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/11/Lecture-14.pdf?download=1"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/11/Lecture-15.pdf",
+    "path": "assets/ibs-archive/2024/11/Lecture-15.pdf",
+    "sha256": "bc5da7d325f05acfdd4e976a6fc3df27b200301631c4adfe954a71c0a42ae4ea"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/11/Lecture-16.pdf",
+    "path": "assets/ibs-archive/2024/11/Lecture-16.pdf",
+    "sha256": "c1d9dcd0c0ab7c7f6d0c6d48990eb3cb5ff857db9974c69bf912e0e7e3e5f3e8"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/11/Lecture-17.pdf",
+    "path": "assets/ibs-archive/2024/11/Lecture-17.pdf",
+    "sha256": "18c0b108f43cce6369808c2f39fdc4b60593926e485414f9dec8c7e12d91b0b0"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/11/Lecture-18.pdf",
+    "path": "assets/ibs-archive/2024/11/Lecture-18.pdf",
+    "sha256": "7f8cd61264aebcc10f28ed4f7ea709c9875a4c36734484bfdb21da5707ba5ccd"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/12/Lecture-19.pdf",
+    "path": "assets/ibs-archive/2024/12/Lecture-19.pdf",
+    "sha256": "bdbd729bb41ab8871058baae79a4c4e236c1f21d8e880d163099fc444bcad237"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/12/Lecture-20.pdf",
+    "path": "assets/ibs-archive/2024/12/Lecture-20.pdf",
+    "sha256": "4576014f513fa92d496f8f25d82a60290d02dd9f056c3279ca009bbf5858fa43"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/12/Lecture-21.pdf",
+    "path": "assets/ibs-archive/2024/12/Lecture-21.pdf",
+    "sha256": "d7271e3b345eba12c4e23f7e269b263eb9ec31c19497b4b7a2ff02baa93c9553"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/12/Lecture-22.pdf",
+    "path": "assets/ibs-archive/2024/12/Lecture-22.pdf",
+    "sha256": "68cdcd9c59a95e5f4427c9c1f7580818f8b16692cb4c4952d29b089c1e1baf32"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/12/Lecture-23.pdf",
+    "path": "assets/ibs-archive/2024/12/Lecture-23.pdf",
+    "sha256": "b9d8ac3c7236dba5107c4cab6c2199aa32bf8cf6e660a9f21d909813f5cfd10e"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/12/Lecture-24.pdf",
+    "path": "assets/ibs-archive/2024/12/Lecture-24.pdf",
+    "sha256": "aa0743c076679450c55986e850da52153236848992fe7e7b2eeecc17529d57ce"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/12/Lecture-25.pdf",
+    "path": "assets/ibs-archive/2024/12/Lecture-25.pdf",
+    "sha256": "0330930bd7cc47bc064acaa1a1bb3fe967c624e18b0151fc11abd2afbd52c29f"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2024/12/Lecture-26.pdf",
+    "path": "assets/ibs-archive/2024/12/Lecture-26.pdf",
+    "sha256": "3ecbd2c360939c241a40ab2db2074498eea308459ebd084bb4c3d699b4e631d5"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2025/01/Lecture-27.pdf",
+    "path": "assets/ibs-archive/2025/01/Lecture-27.pdf",
+    "sha256": "56a4bd727db3d2a81e7637ca604465b119b59b73e03a82881c916bc6651e8521"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2025/01/Lecture-28.pdf",
+    "path": "assets/ibs-archive/2025/01/Lecture-28.pdf",
+    "sha256": "2852de9db7bf7c59279a0c4a55a35e1183532bb98fef39699129a23fc11d1dfc"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2026/04/IMG_0791-1024x683.jpg",
+    "path": "assets/ibs-archive/2026/04/IMG_0791-1024x683.jpg",
+    "sha256": "bec53c20406a6d22b5b918faf217d925656a1e8c7e1bd8e0535dfe837a7d84b3"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2026/04/IMG_0794-1024x683.jpg",
+    "path": "assets/ibs-archive/2026/04/IMG_0794-1024x683.jpg",
+    "sha256": "ab8ffe9f79757d3280e402cc37599bafd40fc6a992961061bffd8c08a08a5a51"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2026/04/IMG_0796-1024x683.jpg",
+    "path": "assets/ibs-archive/2026/04/IMG_0796-1024x683.jpg",
+    "sha256": "cf8813944bacc4345bead35ed8cbfb12472cca2900da8c8e8d09a926cc3beeff"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2026/04/ecopro-summer-school-2025-1-1024x683.jpeg",
+    "path": "assets/ibs-archive/2026/04/ecopro-summer-school-2025-1-1024x683.jpeg",
+    "sha256": "af6dfc4c5d81434037c1497b93d044f4063338d533ba0be7ab30a88ad21d135c"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2026/04/lior-1024x683.jpeg",
+    "path": "assets/ibs-archive/2026/04/lior-1024x683.jpeg",
+    "sha256": "e9e634e28a447740e957c03bb8f95ba7b7252e6145d5df0bbe231f631bd70453"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/04/ecopro.png",
+    "path": "assets/ibs-archive/2022/04/ecopro.png",
+    "sha256": "57cd3df82e2871768714e7cfefc32759f28153039965455f405fad62218d547f"
+  },
+  {
+    "url": "https://www.ibs.re.kr/ecopro/wp-content/uploads/2026/11/de2374bcef5f8d4ab8412fdf78e89a35-scaled.jpg",
+    "path": "assets/ibs-archive/2026/11/de2374bcef5f8d4ab8412fdf78e89a35-scaled.jpg",
+    "sha256": "259113fa541582348ec9154cd82965228d3bf1fa2b5b89fb4f1666f2e9fdfcfd"
   }
 ]

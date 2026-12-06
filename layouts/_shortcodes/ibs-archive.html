@@ -1,0 +1,6 @@
+{{- $key := .Get 0 -}}
+{{- with resources.Get (printf "ibs-page-archive/%s.html" $key) -}}
+  {{- .Content | safeHTML -}}
+{{- else -}}
+  {{- errorf "Missing archived IBS content for %q" $key -}}
+{{- end -}}

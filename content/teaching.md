@@ -4,23 +4,23 @@ title = 'Teaching'
 
 ## Autumn 2024 Extremal Combinatorics II. Methods
 
-> [Autumn 2024](https://www.ibs.re.kr/ecopro/autumn-2024/)
+> [Autumn 2024](/teaching/autumn-2024/)
 
 ## Spring 2024 Extremal Combinatorics I. Topics
 
-> [Spring 2024](https://www.ibs.re.kr/ecopro/spring-2024/)
+> [Spring 2024](/teaching/spring-2024/)
 
 ## Autumn 2022 Topics in Extremal Combinatorics
 
-> [Autumn 2022](https://www.ibs.re.kr/ecopro/autumn-2022/)
+> [Autumn 2022](/teaching/autumn-2022/)
 
 ## Summer 2022 Convexity space
 
-> [Summer 2022](https://www.ibs.re.kr/ecopro/summer-2022/)
+> [Summer 2022](/teaching/summer-2022/)
 
 ## Spring 2022 Discrete geometry
 
-> [Spring 2022](https://www.ibs.re.kr/ecopro/spring-2022/)
+> [Spring 2022](/teaching/spring-2022/)
 
 ## Autumn 2021 Topics 2
 
@@ -42,7 +42,7 @@ title = 'Teaching'
 
 8. Schwartz-Zippel lemma, polynomial identity testing and perfect matching testing  [Tablet note](/assets/fc1f5eef-fall8-tab.pdf)
 9. Discrete Kakeya set is dense, Dvir’s proof and Bukh-Chao’s tight bound  [Tablet note](/assets/1c7beecc-fall9-tab.pdf)
-10. Joints theorem  [Tablet note](https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/03/fall10-tab.pdf)
+10. Joints theorem  Tablet note [file unavailable in source archive]
 11. Capset problem and slice rank of hypermatrices  [Tablet note](/assets/1dac02d1-fall11-tab.pdf)
 12. Capset is exponentially small, Erdős-Szemerédi sunflower conjecture  [Tablet note](/assets/0532ebe4-fall12-tab.pdf)
 13. Combinatorial Nullstellensatz, Cauchy-Davenport  [Tablet note](/assets/c7526fd5-fall13-tab.pdf)
@@ -54,12 +54,12 @@ title = 'Teaching'
 16. Codegree implies induced subgraph counts  [Tablet note](/assets/a198486c-fall16-tab.pdf)
 17. Expander mixing lemma, discrepancy implies codegree  [Tablet note](/assets/b9c010df-fall17-tab.pdf)
 18. Caylay graphs and their eigenvalues, characters of abelian groups, convolutions of two functions  [Tablet note](/assets/c2c501b3-fall18-tab.pdf)
-19. Equivalence of discrepancy and spectral gap for Caylay graphs  [Tablet note](https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/03/fall19-tab.pdf)
+19. Equivalence of discrepancy and spectral gap for Caylay graphs  Tablet note [file unavailable in source archive]
 20. Quasirandom sets in cyclic group, quasirandom 3-uniform hypergraph, quadratic uniformity  [Tablet note](/assets/9388b47c-fall20-tab.pdf)
 
 ## Part 4. Spectral methods
 
-21. Spectral theorem, Hoffman’s bound on indepdence number, Rayleigh quotient, Courant-Fischer  [Tablet note](https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/03/fall21-tab.pdf)
+21. Spectral theorem, Hoffman’s bound on indepdence number, Rayleigh quotient, Courant-Fischer  Tablet note [file unavailable in source archive]
 22. Laplacian, Hoffman’s bound for irregular graphs, quadratic form defined by Laplacian and cuts of graphs  [Tablet note](/assets/5789c600-fall22-tab.pdf)
 23. Spectrum of normalised Laplacian, eigenvalues of Laplacian of complete graphs, stars and hypercubes  [Tablet note](/assets/ca2e1fd3-fall23-tab.pdf)
 24. Isoperimetric number, Cheeger constant, spectral gap defines expander  [Tablet note](/assets/8fa156d5-fall24-tab.pdf)
@@ -73,7 +73,7 @@ title = 'Teaching'
 
 30. Chernoff, Azuma-Hoeffding, McDiarmid’s inequality, deviation inequality for slice of Boolean cube  [Tablet note](/assets/065c03ac-fall30-tab.pdf)
 31. Deviation inequality for slice of Hamming cube, application to sufficient conditions for small intersection of balls  [Tablet note](/assets/e03a21ee-fall31-tab.pdf)
-32. Exponential decay of intersection in Hamming space, application on improvement of Gilbert-Varshamov bound for q-ary codes  [Tablet note](https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/03/fall32-tab.pdf)
+32. Exponential decay of intersection in Hamming space, application on improvement of Gilbert-Varshamov bound for q-ary codes  Tablet note [file unavailable in source archive]
 33. Dimensionality reduction, Johnson-Lindenstrauss lemma  [Tablet note](/assets/277ed29a-fall33-tab.pdf)
 34. Subspace embedding, least square regression  [Tablet note](/assets/22256fb1-fall34-tab.pdf)
 
@@ -125,7 +125,7 @@ title = 'Teaching'
 ## Part 4. Geometric constructions
 
 13. Behrend’s 3-AP-free/Green’s corner-free construction, Erdős-Rothschild problem on books [Tablet note](/assets/90c7ceb9-lecture13-tab.pdf) [Note-13](/assets/2a17eb35-topic-comb-lecture13.pdf)[](http://homepages.warwick.ac.uk/staff/H.Liu.9/topic-comb-lecture13.pdf)
-14. Complex Bollobás-Erdős graphs [Tablet note](/assets/5fc9f839-lecture14-tab.pdf) [Note-14](https://www.ibs.re.kr/ecopro/wp-content/uploads/2022/03/topic-comb-lecture14.pdf)  
+14. Complex Bollobás-Erdős graphs [Tablet note](/assets/5fc9f839-lecture14-tab.pdf) Note-14 [file unavailable in source archive]  
     -HW7: Prob 1, 2, 3 in (AS) Ch7.
 
 ## Part 5. Container theorem
