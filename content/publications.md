@@ -5,6 +5,8 @@ reverse_bibliography = true
 
 ## Preprints
 
+116. [The Bollobás-Eldridge-Catlin conjecture holds asymptotically](https://arxiv.org/abs/2612.10346), 58 pages.  
+     *with Jaehoon Kim*
 115. [Layered vanishing hypergraphs have zero codegree Turán density](https://arxiv.org/abs/2612.04128), 13 pages.  
      *with Laihao Ding, Jie Han, Suyun Jiang, Ander Lamaison*
 114. [Ground sets of intersecting set-pair systems and maximal intersecting families](https://arxiv.org/abs/2611.36499), 21 pages.  
