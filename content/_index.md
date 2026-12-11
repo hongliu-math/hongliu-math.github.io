@@ -2,7 +2,7 @@
 title = 'Home'
 +++
 
-Since December 2026, I have been the Yang Le Distinguished Research Fellow (杨乐首席研究员) at the [Academy of Mathematics and Systems Science, Chinese Academy of Sciences](https://amss.cas.cn/) (AMSS, CAS) in Beijing.
+I am the Yang Le Distinguished Research Fellow (杨乐首席研究员) at the [Academy of Mathematics and Systems Science, Chinese Academy of Sciences](https://english.amss.cas.cn/) (AMSS, CAS) since December 2026.
 
 Before joining CAS, I was the head of the [Extremal Combinatorics and Probability Group](https://www.ibs.re.kr/ecopro/) (**ECOPRO**) and a distinguished research fellow (首席科学家) at the [Institute for Basic Science](https://www.ibs.re.kr/eng.do) (**IBS**). Previously, I was a faculty member and a [UKRI Future Leaders Fellow](https://www.gov.uk/government/news/next-generation-of-prize-winning-researchers-receive-government-investment) at the Mathematics Institute at the [University of Warwick](https://warwick.ac.uk/fac/sci/maths/). Before that, I was a [Leverhulme Early Career Fellow](https://www.iit.edu/news/applied-mathematics-hemanshu-kaul-and-alumnus-hong-liu-give-invited-talks-2018-international), working with [Oleg Pikhurko](https://pikhurko.github.io/). I received my PhD in 2015 from the [University of Illinois Urbana-Champaign](https://math.illinois.edu/), where I was advised by [József Balogh](https://sites.google.com/view/jozsefbaloghmath/home).
 
