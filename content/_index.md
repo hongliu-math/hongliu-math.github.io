@@ -9,7 +9,7 @@ Before joining CAS, I was the head of the [Extremal Combinatorics and Probabilit
 ## Service
 
 - Combinatorica, editorial board (2026.1-).
-- SIAM Journal on Discrete Mathematics (2023.1-2025.12), editorial board.
+- SIAM Journal on Discrete Mathematics, editorial board (2023.1-2025.12).
 - EuroComb 2027, Program Committee.
 - [ASIACOMB 2026](https://asiacomb.com/), Chair.
 
