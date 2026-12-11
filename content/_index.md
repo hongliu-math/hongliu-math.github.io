@@ -15,7 +15,7 @@ I am interested in extremal and probabilistic combinatorics, graph theory, discr
 
 ### Selected recent work
 
-- [A proof of Chvátal’s conjecture via a sharp correlation inequality](https://arxiv.org/abs/2609.19123), *with Fan Chang, Miao Liu*
+- [A proof of Chvátal’s conjecture via a sharp correlation inequality](https://arxiv.org/abs/2609.19123), *with Fan Chang, Miao Liu*. See also [Gil Kalai’s blog](https://gilkalai.wordpress.com/2026/11/20/fan-chang-hong-liu-and-maio-liu-proved-chvatals-1972-conjecture/)
 - [Solution of uniform Turán’s Tetrahedron Problem](https://arxiv.org/abs/2609.08336), *with Bartłomiej Kielak, Daniel Kráľ, Ander Lamaison, Xichao Shu, Zhuo Wu*
 - [The Erdős–Gallai bound for consecutive even cycle lengths](https://arxiv.org/abs/2608.27404), *with Yaobin Chen, Xia Wang, Xin Wei, Fan Yang*
 - [Structural Reductions for Monochromatic Matchings and Ramsey Tilings](https://arxiv.org/abs/2606.24863), *with Maksim Turevskii, Lanchao Wang, Zhifei Yan*
