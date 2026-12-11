@@ -1,7 +1,7 @@
 {
-  "photos": 187,
+  "photos": 188,
   "graphics": 34,
-  "missing": 4,
+  "missing": 3,
   "albums": [
     {
       "id": "group-photos",
@@ -990,6 +990,12 @@
           "width": 1000,
           "height": 1000,
           "label": "Zichao Dong 董子超"
+        },
+        {
+          "file": "8bcee87fd22dd0b1.webp",
+          "width": 1000,
+          "height": 1000,
+          "label": "Jing Wang 王婧"
         },
         {
           "file": "28edc5053e5fd60e.webp",
