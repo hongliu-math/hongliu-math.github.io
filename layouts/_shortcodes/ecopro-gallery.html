@@ -1,0 +1,20 @@
+{{- $gallery := site.Data.ecopro_gallery -}}
+{{- if not $gallery -}}{{- errorf "Missing ECOPRO photo archive data" -}}{{- end -}}
+<p class="ecopro-gallery-summary">{{ $gallery.photos }} photographs and {{ $gallery.graphics }} event graphics, grouped by subject. Open a group and select a picture for a larger view.</p>
+<div class="ecopro-gallery">
+{{- range $index, $album := $gallery.albums }}
+  <details class="ecopro-album" id="{{ $album.id }}"{{ if eq $index 0 }} open{{ end }}>
+    <summary>{{ $album.title }} <span>({{ len $album.images }})</span></summary>
+    <div class="ecopro-photos">
+      {{- range $album.images -}}
+        {{- $file := printf "/assets/ecopro-gallery/%s" .file -}}
+        {{- if not (fileExists (printf "static%s" $file)) -}}{{- errorf "Missing ECOPRO archive photo: %s" $file -}}{{- end -}}
+        <figure>
+          <a href="{{ $file }}"><img src="{{ $file }}" width="{{ .width }}" height="{{ .height }}" alt="{{ .label }}" loading="lazy" decoding="async"></a>
+          <figcaption>{{ .label }}</figcaption>
+        </figure>
+      {{- end }}
+    </div>
+  </details>
+{{- end }}
+</div>

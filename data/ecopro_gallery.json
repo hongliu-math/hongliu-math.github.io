@@ -1,0 +1,1411 @@
+{
+  "photos": 187,
+  "graphics": 34,
+  "missing": 4,
+  "albums": [
+    {
+      "id": "group-photos",
+      "title": "Group photos",
+      "images": [
+        {
+          "file": "b81b0c00eaa07777.webp",
+          "width": 1024,
+          "height": 683,
+          "label": "ECOPRO group photo, 2022.10.11"
+        },
+        {
+          "file": "9ae6c3e2f5c1da06.webp",
+          "width": 1024,
+          "height": 683,
+          "label": "ECOPRO group photo, 2022.10.11"
+        },
+        {
+          "file": "472afe81633b3316.webp",
+          "width": 1024,
+          "height": 683,
+          "label": "ECOPRO group photo, 2022.5.19"
+        },
+        {
+          "file": "ffeebda7755729af.webp",
+          "width": 300,
+          "height": 224,
+          "label": "ECOPRO group photo, 2022.5.19"
+        },
+        {
+          "file": "fd5d2884c13a3d38.webp",
+          "width": 1040,
+          "height": 693,
+          "label": "ECOPRO group photo"
+        },
+        {
+          "file": "50a4a12ae16ac118.webp",
+          "width": 1040,
+          "height": 624,
+          "label": "IBS campus in daylight"
+        }
+      ]
+    },
+    {
+      "id": "opening-conference-april-2022",
+      "title": "Opening conference · April 2022",
+      "images": [
+        {
+          "file": "0833a7fb1a21a767.webp",
+          "width": 1040,
+          "height": 586,
+          "label": "Online opening conference, 6 April 2022"
+        },
+        {
+          "file": "3adb0d82bf019e0a.webp",
+          "width": 1040,
+          "height": 585,
+          "label": "ECOPRO Opening Conference, April 2022"
+        }
+      ]
+    },
+    {
+      "id": "discrete-math-seminar",
+      "title": "Discrete Math Seminar",
+      "images": [
+        {
+          "file": "59614317c66a9c21.webp",
+          "width": 1040,
+          "height": 693,
+          "label": "Florent Koechlin 10.18"
+        },
+        {
+          "file": "1d59e327b1fc32fc.webp",
+          "width": 1040,
+          "height": 693,
+          "label": "Nika Salia 10.11"
+        },
+        {
+          "file": "b7f0ac684379c7bc.webp",
+          "width": 1040,
+          "height": 693,
+          "label": "Zixiang Xu 10.4"
+        },
+        {
+          "file": "4c8f72ece704bad6.webp",
+          "width": 1040,
+          "height": 693,
+          "label": "Alexander Clifton 9.27"
+        },
+        {
+          "file": "d90de417b6fdaeef.webp",
+          "width": 1040,
+          "height": 693,
+          "label": "Sebastian Wiederrecht 9.13"
+        },
+        {
+          "file": "12d71b8e7ca22fa7.webp",
+          "width": 1040,
+          "height": 693,
+          "label": "Bjarne Schülke 9.6"
+        },
+        {
+          "file": "19bb98250acf25d2.webp",
+          "width": 1040,
+          "height": 693,
+          "label": "Jun Gao 8.30"
+        },
+        {
+          "file": "c8d52bc2c7b5423b.webp",
+          "width": 1040,
+          "height": 693,
+          "label": "Raul Lopes 8.23"
+        },
+        {
+          "file": "a658221a6fcd95e2.webp",
+          "width": 1040,
+          "height": 693,
+          "label": "Noleen Köhler 8.16"
+        },
+        {
+          "file": "26a69b54898238cb.webp",
+          "width": 1040,
+          "height": 693,
+          "label": "Eun Jung Kim 8.9"
+        },
+        {
+          "file": "6ba705d79b17b2b5.webp",
+          "width": 1040,
+          "height": 624,
+          "label": "Seunghun Lee 8.1"
+        },
+        {
+          "file": "86aecc4fa1ebc45e.webp",
+          "width": 1040,
+          "height": 693,
+          "label": "Jinyoung Park 7.18"
+        },
+        {
+          "file": "4a0da5011187bce3.webp",
+          "width": 1040,
+          "height": 624,
+          "label": "Kevin Hendrey 7.11"
+        },
+        {
+          "file": "a2debb2a481ffc51.webp",
+          "width": 1040,
+          "height": 693,
+          "label": "Eric Vigoda 7.4"
+        },
+        {
+          "file": "734ed3b09c0183af.webp",
+          "width": 1040,
+          "height": 693,
+          "label": "Ben Lund 6.27"
+        },
+        {
+          "file": "4ddcf71458596154.webp",
+          "width": 1040,
+          "height": 693,
+          "label": "Amadeus Reinald 6.13"
+        },
+        {
+          "file": "4ebb1905a99b3f71.webp",
+          "width": 1040,
+          "height": 693,
+          "label": "Hongseok Yang 5.30"
+        },
+        {
+          "file": "6db9205ecf45b26a.webp",
+          "width": 1040,
+          "height": 693,
+          "label": "Stijn Cambie 5.23"
+        },
+        {
+          "file": "e843d42315246ec7.webp",
+          "width": 1040,
+          "height": 693,
+          "label": "Andreas Holmsen 5.16"
+        },
+        {
+          "file": "db36e3fe40f3fb92.webp",
+          "width": 1040,
+          "height": 693,
+          "label": "Kyeongsik Nam 5.9"
+        },
+        {
+          "file": "87e856a1bc1e4577.webp",
+          "width": 1040,
+          "height": 693,
+          "label": "Cheolwon Heo 5.2"
+        },
+        {
+          "file": "3444d0c1a08e1c10.webp",
+          "width": 1040,
+          "height": 693,
+          "label": "Boram Park 4.25"
+        },
+        {
+          "file": "be8c75b5bf8af497.webp",
+          "width": 1040,
+          "height": 585,
+          "label": "Younjin Kim 4.11"
+        }
+      ]
+    },
+    {
+      "id": "ibs-internal-workshop-2022",
+      "title": "IBS Internal Workshop · 2022",
+      "images": [
+        {
+          "file": "7f470dccc79f63dd.webp",
+          "width": 300,
+          "height": 200,
+          "label": "IBS Internal Workshop 2022.10.31-11.3"
+        },
+        {
+          "file": "502a2ce64d191e5c.webp",
+          "width": 1024,
+          "height": 684,
+          "label": "IBS Internal Workshop 2022.10.31-11.3"
+        },
+        {
+          "file": "afaa27582292c043.webp",
+          "width": 300,
+          "height": 169,
+          "label": "IBS Internal Workshop 2022.10.31-11.3"
+        },
+        {
+          "file": "033cb614823df214.webp",
+          "width": 1024,
+          "height": 768,
+          "label": "IBS Internal Workshop 2022.10.31-11.3"
+        },
+        {
+          "file": "032d6a8c09ab81f1.webp",
+          "width": 1024,
+          "height": 768,
+          "label": "IBS Internal Workshop 2022.10.31-11.3"
+        },
+        {
+          "file": "45cad9985c242493.webp",
+          "width": 300,
+          "height": 200,
+          "label": "IBS Internal Workshop 2022.10.31-11.3"
+        },
+        {
+          "file": "4e55a79dbbbfbd5a.webp",
+          "width": 1040,
+          "height": 695,
+          "label": "IBS Internal Workshop 2022.10.31-11.3"
+        }
+      ]
+    },
+    {
+      "id": "summer-research-program-2025",
+      "title": "Summer Research Program · 2025",
+      "images": [
+        {
+          "file": "51f4774d75a88c05.webp",
+          "width": 1040,
+          "height": 694,
+          "label": "2025 Summer Research Program"
+        },
+        {
+          "file": "16b85c02ccb62fe4.webp",
+          "width": 1024,
+          "height": 683,
+          "label": "ECOPRO 2025 Summer Research Program Successfully Concludes"
+        },
+        {
+          "file": "78ef23e6a51f0540.webp",
+          "width": 1024,
+          "height": 683,
+          "label": "ECOPRO 2025 Summer Research Program Successfully Concludes"
+        },
+        {
+          "file": "e2e0b86240ece020.webp",
+          "width": 1024,
+          "height": 683,
+          "label": "ECOPRO 2025 Summer Research Program Successfully Concludes"
+        },
+        {
+          "file": "626e00317e97530b.webp",
+          "width": 1024,
+          "height": 683,
+          "label": "ECOPRO 2025 Summer Research Program Successfully Concludes"
+        }
+      ]
+    },
+    {
+      "id": "summer-school-2023",
+      "title": "Summer School · 2023",
+      "images": [
+        {
+          "file": "4d42f4142d673021.webp",
+          "width": 1040,
+          "height": 469,
+          "label": "Summer school 2023 part 2 at SDU"
+        },
+        {
+          "file": "a8b28cf4c009ba12.webp",
+          "width": 1040,
+          "height": 780,
+          "label": "Summer school 2023 part 2 at SDU"
+        },
+        {
+          "file": "b1e47c46fe831f3e.webp",
+          "width": 1040,
+          "height": 780,
+          "label": "Summer school 2023 part 2 at SDU"
+        },
+        {
+          "file": "75e95f85a5f7fc2c.webp",
+          "width": 1040,
+          "height": 780,
+          "label": "Summer school 2023 part 2 at SDU"
+        },
+        {
+          "file": "07be00721ba5a55d.webp",
+          "width": 1040,
+          "height": 780,
+          "label": "Summer school 2023 part 2 at SDU"
+        },
+        {
+          "file": "a672e831f7f854b8.webp",
+          "width": 1040,
+          "height": 585,
+          "label": "Summer school 2023 part 2 at SDU"
+        },
+        {
+          "file": "c04beadf51b55d0b.webp",
+          "width": 1040,
+          "height": 624,
+          "label": "Summer school 2023 part 1 at IBS"
+        },
+        {
+          "file": "6eca75c439bc9e7f.webp",
+          "width": 1040,
+          "height": 780,
+          "label": "Summer school 2023 part 1 at IBS"
+        },
+        {
+          "file": "f7527fd4fe1efc0c.webp",
+          "width": 1040,
+          "height": 780,
+          "label": "Summer school 2023 part 1 at IBS"
+        },
+        {
+          "file": "4bafced4466f0e7e.webp",
+          "width": 1040,
+          "height": 780,
+          "label": "Summer school 2023 part 1 at IBS"
+        }
+      ]
+    },
+    {
+      "id": "winter-school-2026",
+      "title": "Winter School · 2026",
+      "images": [
+        {
+          "file": "746edb6dca653b2f.webp",
+          "width": 212,
+          "height": 300,
+          "label": "Winter school 2026"
+        },
+        {
+          "file": "0fef8f1e1d88e99e.webp",
+          "width": 1024,
+          "height": 683,
+          "label": "Winter school 2026"
+        },
+        {
+          "file": "b2d2c9565f08c2cf.webp",
+          "width": 1024,
+          "height": 768,
+          "label": "Winter school 2026"
+        },
+        {
+          "file": "4f624df98ff051fa.webp",
+          "width": 1024,
+          "height": 768,
+          "label": "Winter school 2026"
+        }
+      ]
+    },
+    {
+      "id": "korean-student-combinatorics-workshop-2026",
+      "title": "Korean Student Combinatorics Workshop · 2026",
+      "images": [
+        {
+          "file": "574088b5eac9b207.webp",
+          "width": 1040,
+          "height": 780,
+          "label": "Korean Student Combinatorics Workshop"
+        },
+        {
+          "file": "b2b6a11a7b0d530f.webp",
+          "width": 1024,
+          "height": 768,
+          "label": "Korean Student Combinatorics Workshop"
+        },
+        {
+          "file": "2b12e3aac7cb5a61.webp",
+          "width": 768,
+          "height": 576,
+          "label": "Korean Student Combinatorics Workshop"
+        },
+        {
+          "file": "2cfd61f243a0fd75.webp",
+          "width": 768,
+          "height": 1024,
+          "label": "Korean Student Combinatorics Workshop"
+        },
+        {
+          "file": "2eab7f52d476b3a6.webp",
+          "width": 300,
+          "height": 225,
+          "label": "Korean Student Combinatorics Workshop"
+        },
+        {
+          "file": "4de05933b574ed18.webp",
+          "width": 768,
+          "height": 576,
+          "label": "Korean Student Combinatorics Workshop"
+        }
+      ]
+    },
+    {
+      "id": "other-conferences-and-schools",
+      "title": "Other conferences and schools",
+      "images": [
+        {
+          "file": "4b3fa2a6bf9c01aa.webp",
+          "width": 1040,
+          "height": 394,
+          "label": "Discrete Analysis workshop at Yonsei"
+        },
+        {
+          "file": "1298549a1d7b6b56.webp",
+          "width": 150,
+          "height": 150,
+          "label": "Development in Combinatorics 4th workshop 2024"
+        },
+        {
+          "file": "39d6b6ddf1293882.webp",
+          "width": 150,
+          "height": 150,
+          "label": "Development in Combinatorics 4th workshop 2024"
+        },
+        {
+          "file": "ab503b063d84b522.webp",
+          "width": 150,
+          "height": 150,
+          "label": "Development in Combinatorics 4th workshop 2024"
+        },
+        {
+          "file": "4ddefaf4f9a7fff0.webp",
+          "width": 150,
+          "height": 150,
+          "label": "Development in Combinatorics 4th workshop 2024"
+        },
+        {
+          "file": "fabc9d7de7d81576.webp",
+          "width": 150,
+          "height": 150,
+          "label": "Development in Combinatorics 4th workshop 2024"
+        },
+        {
+          "file": "5dffb79b5fe233e8.webp",
+          "width": 150,
+          "height": 150,
+          "label": "Development in Combinatorics 4th workshop 2024"
+        },
+        {
+          "file": "e3989d8c410ca78d.webp",
+          "width": 150,
+          "height": 150,
+          "label": "Development in Combinatorics 4th workshop 2024"
+        },
+        {
+          "file": "fe06fc912c57e7d6.webp",
+          "width": 150,
+          "height": 150,
+          "label": "Development in Combinatorics 4th workshop 2024"
+        },
+        {
+          "file": "cb25e65b532f7ad6.webp",
+          "width": 1040,
+          "height": 693,
+          "label": "3rd Developments in Combinatorics Workshop"
+        },
+        {
+          "file": "370300cb43451f93.webp",
+          "width": 300,
+          "height": 200,
+          "label": "3rd Developments in Combinatorics Workshop"
+        },
+        {
+          "file": "26d41ed71702607b.webp",
+          "width": 150,
+          "height": 150,
+          "label": "Online workshop “Developments in Combinatorics”"
+        },
+        {
+          "file": "a34f9ea53ffdf9eb.webp",
+          "width": 150,
+          "height": 150,
+          "label": "Online workshop “Developments in Combinatorics”"
+        },
+        {
+          "file": "96dc44b0261df052.webp",
+          "width": 300,
+          "height": 300,
+          "label": "Online workshop “Developments in Combinatorics”"
+        },
+        {
+          "file": "68b9e0ecd5804310.webp",
+          "width": 150,
+          "height": 150,
+          "label": "Online workshop “Developments in Combinatorics”"
+        },
+        {
+          "file": "3ed91249463bc9bf.webp",
+          "width": 150,
+          "height": 150,
+          "label": "Online workshop “Developments in Combinatorics”"
+        },
+        {
+          "file": "3713a93b1a7ae7e1.webp",
+          "width": 300,
+          "height": 300,
+          "label": "Online workshop “Developments in Combinatorics”"
+        },
+        {
+          "file": "72ba697f48318f2b.webp",
+          "width": 100,
+          "height": 100,
+          "label": "Online workshop “Developments in Combinatorics”"
+        },
+        {
+          "file": "d96e02225320b5bb.webp",
+          "width": 150,
+          "height": 150,
+          "label": "Online workshop “Developments in Combinatorics”"
+        },
+        {
+          "file": "c57e1ccc54654ede.webp",
+          "width": 150,
+          "height": 150,
+          "label": "Online workshop “Developments in Combinatorics”"
+        },
+        {
+          "file": "c266f22dc2c653a8.webp",
+          "width": 150,
+          "height": 150,
+          "label": "Online workshop “Developments in Combinatorics”"
+        },
+        {
+          "file": "169f97cefb145baf.webp",
+          "width": 1040,
+          "height": 694,
+          "label": "Combinatorics Workshop at GIST"
+        },
+        {
+          "file": "d43b5bdafa9c0da7.webp",
+          "width": 150,
+          "height": 150,
+          "label": "IBS ECOPRO Opening Conference"
+        },
+        {
+          "file": "d773713a7f14f092.webp",
+          "width": 150,
+          "height": 150,
+          "label": "IBS ECOPRO Opening Conference"
+        },
+        {
+          "file": "ce727ec312774721.webp",
+          "width": 150,
+          "height": 150,
+          "label": "IBS ECOPRO Opening Conference"
+        },
+        {
+          "file": "e02334fa9962ae2e.webp",
+          "width": 150,
+          "height": 150,
+          "label": "IBS ECOPRO Opening Conference"
+        },
+        {
+          "file": "51ab446fae95c99f.webp",
+          "width": 150,
+          "height": 150,
+          "label": "IBS ECOPRO Opening Conference"
+        },
+        {
+          "file": "72a8731e35113940.webp",
+          "width": 150,
+          "height": 150,
+          "label": "IBS ECOPRO Opening Conference"
+        },
+        {
+          "file": "c2dbf83398502f28.webp",
+          "width": 150,
+          "height": 150,
+          "label": "IBS ECOPRO Opening Conference"
+        },
+        {
+          "file": "923fe8c46798e666.webp",
+          "width": 150,
+          "height": 150,
+          "label": "IBS ECOPRO Opening Conference"
+        },
+        {
+          "file": "ce59187d3bc47dda.webp",
+          "width": 150,
+          "height": 150,
+          "label": "IBS ECOPRO Opening Conference"
+        },
+        {
+          "file": "4ffe4cd5306596c6.webp",
+          "width": 150,
+          "height": 150,
+          "label": "IBS ECOPRO Opening Conference"
+        }
+      ]
+    },
+    {
+      "id": "group-life-and-milestones",
+      "title": "Group life and milestones",
+      "images": [
+        {
+          "file": "1d13ecc35d558bf3.webp",
+          "width": 1040,
+          "height": 693,
+          "label": "IBS culture day 2022.6.22"
+        },
+        {
+          "file": "6c86dc8f9e5f2604.webp",
+          "width": 1040,
+          "height": 693,
+          "label": "IBS culture day 2022.6.22"
+        },
+        {
+          "file": "5a196b235535b5dc.webp",
+          "width": 1040,
+          "height": 693,
+          "label": "IBS culture day 2022.6.22"
+        },
+        {
+          "file": "d6ba233a6f4f4ba6.webp",
+          "width": 1040,
+          "height": 693,
+          "label": "IBS culture day 2022.6.22"
+        },
+        {
+          "file": "870c7e947e5da27f.webp",
+          "width": 300,
+          "height": 225,
+          "label": "IBS sport monster day 2022.6.21"
+        },
+        {
+          "file": "6b022265696064c2.webp",
+          "width": 300,
+          "height": 225,
+          "label": "IBS sport monster day 2022.6.21"
+        },
+        {
+          "file": "d38ef4dd5ac56f97.webp",
+          "width": 225,
+          "height": 300,
+          "label": "IBS sport monster day 2022.6.21"
+        },
+        {
+          "file": "65b5094f3aa6dca8.webp",
+          "width": 1024,
+          "height": 576,
+          "label": "Night around IBS"
+        },
+        {
+          "file": "d7eacea3dd2429c4.webp",
+          "width": 576,
+          "height": 1024,
+          "label": "Night around IBS"
+        },
+        {
+          "file": "ce34add21fad4912.webp",
+          "width": 1040,
+          "height": 600,
+          "label": "Barbecue after seminar 2022.5.16"
+        },
+        {
+          "file": "e712af278fcefa42.webp",
+          "width": 1040,
+          "height": 693,
+          "label": "Barbecue after seminar 2022.5.16"
+        },
+        {
+          "file": "2caf0fe64a91d1a9.webp",
+          "width": 1040,
+          "height": 693,
+          "label": "Barbecue after seminar 2022.5.16"
+        },
+        {
+          "file": "6fde9af4ba4bb668.webp",
+          "width": 1040,
+          "height": 624,
+          "label": "Welcome our new research fellow Eng Keat Hng!"
+        },
+        {
+          "file": "147e22ef162bee14.webp",
+          "width": 1040,
+          "height": 624,
+          "label": "Welcome our new research fellow Felix Christian Clemen!"
+        },
+        {
+          "file": "e7af6ef50877b590.webp",
+          "width": 300,
+          "height": 200,
+          "label": "Welcome our new Young Scientist Fellow Bjarne Schülke!"
+        },
+        {
+          "file": "578e94d9b4d41cfd.webp",
+          "width": 1040,
+          "height": 624,
+          "label": "Dongyeap Kang got Sangsan Prize for Young Mathematicians! Congratulations!"
+        },
+        {
+          "file": "9b275e7f1f54ba25.webp",
+          "width": 1040,
+          "height": 693,
+          "label": "Dongyeap Kang got Sangsan Prize for Young Mathematicians! Congratulations!"
+        },
+        {
+          "file": "301103fe45814b9c.webp",
+          "width": 1040,
+          "height": 693,
+          "label": "Dongyeap Kang got Sangsan Prize for Young Mathematicians! Congratulations!"
+        },
+        {
+          "file": "ed1e829921350509.webp",
+          "width": 1040,
+          "height": 693,
+          "label": "Dongyeap Kang got Sangsan Prize for Young Mathematicians! Congratulations!"
+        },
+        {
+          "file": "ff9339ca6ee328e7.webp",
+          "width": 1040,
+          "height": 693,
+          "label": "Dongyeap Kang got Sangsan Prize for Young Mathematicians! Congratulations!"
+        },
+        {
+          "file": "9aa8db6809cf6c7a.webp",
+          "width": 1040,
+          "height": 624,
+          "label": "Welcome our new research fellows Zichao Dong and Ander Lamaison, and visiting student Qiang Zhou!"
+        },
+        {
+          "file": "bb9a23af48bc7a9e.webp",
+          "width": 1040,
+          "height": 520,
+          "label": "Welcome our new research fellows Minho Cho and Younjin Kim!"
+        },
+        {
+          "file": "85e29c0b83a81add.webp",
+          "width": 1040,
+          "height": 624,
+          "label": "Welcome our new visiting scholar Suyun Jiang!"
+        },
+        {
+          "file": "46736bf7af47514e.webp",
+          "width": 1040,
+          "height": 624,
+          "label": "Welcome Nika Salia! First cohort assembled!"
+        },
+        {
+          "file": "7e090fbbab111385.webp",
+          "width": 1040,
+          "height": 624,
+          "label": "Welcome our new research fellow Zixiang Xu!"
+        },
+        {
+          "file": "73db1d7ea00766c8.webp",
+          "width": 1040,
+          "height": 624,
+          "label": "Welcome our new research fellow Jun Gao!"
+        },
+        {
+          "file": "240b8235e93d02a9.webp",
+          "width": 1040,
+          "height": 624,
+          "label": "Our first research fellow"
+        },
+        {
+          "file": "62a7d71bc4404014.webp",
+          "width": 1040,
+          "height": 624,
+          "label": "Our YouTube channel"
+        },
+        {
+          "file": "fa435af541bf2f4c.webp",
+          "width": 1040,
+          "height": 650,
+          "label": "Day 1"
+        },
+        {
+          "file": "65106c6942af1e8b.webp",
+          "width": 1040,
+          "height": 734,
+          "label": "Day 1"
+        },
+        {
+          "file": "b773c3d18c05399f.webp",
+          "width": 1040,
+          "height": 780,
+          "label": "Day 1"
+        },
+        {
+          "file": "0d67da8b0a70a3e8.webp",
+          "width": 1040,
+          "height": 780,
+          "label": "Day 1"
+        },
+        {
+          "file": "85cc3c26ddd64e72.webp",
+          "width": 1040,
+          "height": 624,
+          "label": "IBS campus at night"
+        }
+      ]
+    },
+    {
+      "id": "reading-groups",
+      "title": "Reading groups",
+      "images": [
+        {
+          "file": "d0a5179ca7f6bc8f.webp",
+          "width": 1040,
+          "height": 585,
+          "label": "Hong Liu 4.27"
+        }
+      ]
+    },
+    {
+      "id": "portraits",
+      "title": "Portraits",
+      "images": [
+        {
+          "file": "c903f2986ccd6b0e.webp",
+          "width": 862,
+          "height": 784,
+          "label": "Hong Liu 刘鸿"
+        },
+        {
+          "file": "bbe9719b6b001ca7.webp",
+          "width": 1040,
+          "height": 980,
+          "label": "Péter Pál Pach"
+        },
+        {
+          "file": "196a7dff0fefddff.webp",
+          "width": 960,
+          "height": 960,
+          "label": "Bjarne Schülke"
+        },
+        {
+          "file": "638f9b634204e9c7.webp",
+          "width": 1000,
+          "height": 1000,
+          "label": "Eng Keat Hng"
+        },
+        {
+          "file": "682548cb02dd3998.webp",
+          "width": 1000,
+          "height": 1000,
+          "label": "Zhifei Yan 阎知非"
+        },
+        {
+          "file": "a464533e7e181ddc.webp",
+          "width": 1000,
+          "height": 1000,
+          "label": "Xiaofan Yuan 袁晓璠"
+        },
+        {
+          "file": "77f8f570b3163f0e.webp",
+          "width": 1000,
+          "height": 1000,
+          "label": "Xin Wei 魏歆"
+        },
+        {
+          "file": "43c085775217eec2.webp",
+          "width": 1000,
+          "height": 1000,
+          "label": "Simón Piga"
+        },
+        {
+          "file": "f3f9ef8b01b482e9.webp",
+          "width": 1000,
+          "height": 1000,
+          "label": "Yaobin Chen 陈耀斌"
+        },
+        {
+          "file": "0df3d0bd84d1ff5e.webp",
+          "width": 1040,
+          "height": 859,
+          "label": "Mingyuan Rong 戎明远"
+        },
+        {
+          "file": "efdfe86e2984add1.webp",
+          "width": 680,
+          "height": 680,
+          "label": "Jaehoon Kim 김재훈"
+        },
+        {
+          "file": "ba44f5821cf081df.webp",
+          "width": 648,
+          "height": 648,
+          "label": "Joonkyung Lee 이준경"
+        },
+        {
+          "file": "4bc6cd2a190ee484.webp",
+          "width": 1000,
+          "height": 1000,
+          "label": "Fan Yang 杨帆"
+        },
+        {
+          "file": "ca84ee398810b5d8.webp",
+          "width": 1000,
+          "height": 1000,
+          "label": "Xiaowei Yu 于筱蔚"
+        },
+        {
+          "file": "93304ca4e6449f1a.webp",
+          "width": 1000,
+          "height": 1000,
+          "label": "Zhenzhen Lou 娄贞贞"
+        },
+        {
+          "file": "646c71122ba01c29.webp",
+          "width": 1000,
+          "height": 1000,
+          "label": "Heng Li 李恒"
+        },
+        {
+          "file": "0a905322c9475dac.webp",
+          "width": 1000,
+          "height": 1000,
+          "label": "Qiancheng Ouyang 欧阳前程"
+        },
+        {
+          "file": "d264331d6fd4445c.webp",
+          "width": 481,
+          "height": 481,
+          "label": "Hyunwoo Lee 이현우"
+        },
+        {
+          "file": "a9fa764ca89a159b.webp",
+          "width": 1000,
+          "height": 1000,
+          "label": "Nannan Chen 陈楠楠"
+        },
+        {
+          "file": "c1bf63c060f08ef4.webp",
+          "width": 1000,
+          "height": 1000,
+          "label": "Xinqi Huang 黄欣祺"
+        },
+        {
+          "file": "0a5d8c2bf59f21dd.webp",
+          "width": 1000,
+          "height": 1000,
+          "label": "Xia Wang 王霞"
+        },
+        {
+          "file": "d35a027675143d24.webp",
+          "width": 1000,
+          "height": 1000,
+          "label": "Miao Liu 刘苗"
+        },
+        {
+          "file": "e821fefbead1d18d.webp",
+          "width": 1000,
+          "height": 1000,
+          "label": "Mengyuan Niu 牛梦媛"
+        },
+        {
+          "file": "d66fac4347f8c824.webp",
+          "width": 1000,
+          "height": 1000,
+          "label": "Zichao Dong 董子超"
+        },
+        {
+          "file": "28edc5053e5fd60e.webp",
+          "width": 1000,
+          "height": 1000,
+          "label": "Eero Räty"
+        },
+        {
+          "file": "55a6662fbd41044f.webp",
+          "width": 1000,
+          "height": 1000,
+          "label": "Ander Lamaison"
+        },
+        {
+          "file": "04eda5f1de77e8c2.webp",
+          "width": 1040,
+          "height": 1040,
+          "label": "Zixiang Xu 徐子翔"
+        },
+        {
+          "file": "4f745f42edbcea51.webp",
+          "width": 1000,
+          "height": 1000,
+          "label": "Dongyeap Kang 강동엽"
+        },
+        {
+          "file": "a996a36c563e7793.webp",
+          "width": 924,
+          "height": 924,
+          "label": "Jun Gao 高峻"
+        },
+        {
+          "file": "fd5db7d02c18fb1b.webp",
+          "width": 1000,
+          "height": 1000,
+          "label": "Minho Cho 조민호"
+        },
+        {
+          "file": "0cbfa7455b4970eb.webp",
+          "width": 1000,
+          "height": 1000,
+          "label": "Felix Christian Clemen"
+        },
+        {
+          "file": "f7bc7ceaa15cc8ac.webp",
+          "width": 1000,
+          "height": 1000,
+          "label": "Younjin Kim 김연진"
+        },
+        {
+          "file": "9c172034a7d5c517.webp",
+          "width": 317,
+          "height": 298,
+          "label": "Stijn Cambie"
+        },
+        {
+          "file": "c1734624b1971a89.webp",
+          "width": 1040,
+          "height": 1040,
+          "label": "Nika Salia"
+        },
+        {
+          "file": "c15fd701f20b5105.webp",
+          "width": 1000,
+          "height": 1000,
+          "label": "Meng Ji 冀蒙"
+        },
+        {
+          "file": "b08a51433d6eceb7.webp",
+          "width": 550,
+          "height": 510,
+          "label": "Yulai Ma 马雨来"
+        },
+        {
+          "file": "615e21b1ee1e6af2.webp",
+          "width": 1000,
+          "height": 1000,
+          "label": "Laihao Ding 丁来浩"
+        },
+        {
+          "file": "1033a8ee69105121.webp",
+          "width": 1000,
+          "height": 1000,
+          "label": "Ruonan Li 李若楠"
+        },
+        {
+          "file": "88e69937a9a6c671.webp",
+          "width": 1000,
+          "height": 1000,
+          "label": "Suyun Jiang 江素云"
+        },
+        {
+          "file": "e311b348dc6d6f0a.webp",
+          "width": 1000,
+          "height": 1000,
+          "label": "Chong Shangguan 上官冲"
+        },
+        {
+          "file": "8ea104e85e791a04.webp",
+          "width": 1040,
+          "height": 1040,
+          "label": "Seonghyuk Im 임성혁"
+        },
+        {
+          "file": "595061b9c4e3f153.webp",
+          "width": 1000,
+          "height": 1000,
+          "label": "Caihong Yang 杨彩虹"
+        },
+        {
+          "file": "23b2bb715d614d70.webp",
+          "width": 1000,
+          "height": 1000,
+          "label": "Yuzhen Qi 祁玉珍"
+        },
+        {
+          "file": "29cc488079192312.webp",
+          "width": 1000,
+          "height": 1000,
+          "label": "Shuaichao Wang 王帅朝"
+        },
+        {
+          "file": "727ef99ea5041563.webp",
+          "width": 1040,
+          "height": 624,
+          "label": "Bingyu Luan 栾炳钰"
+        },
+        {
+          "file": "583921123cf07df5.webp",
+          "width": 202,
+          "height": 202,
+          "label": "Zhuo Wu 吴茁"
+        },
+        {
+          "file": "09d82e3de7fb84b9.webp",
+          "width": 864,
+          "height": 1040,
+          "label": "Xichao Shu 舒希超"
+        },
+        {
+          "file": "3b32405f3badf099.webp",
+          "width": 1040,
+          "height": 1040,
+          "label": "Shumin Sun 孙淑敏"
+        },
+        {
+          "file": "f7897bde3e63590b.webp",
+          "width": 1000,
+          "height": 1000,
+          "label": "Qiang Zhou 周强"
+        },
+        {
+          "file": "12ec0f32d2e29797.webp",
+          "width": 1000,
+          "height": 1000,
+          "label": "Yisai Xue 薛益赛"
+        },
+        {
+          "file": "c711d1dd39a0f96e.webp",
+          "width": 1000,
+          "height": 1000,
+          "label": "Haotian Yang 杨昊天"
+        },
+        {
+          "file": "d99267037c476bd1.webp",
+          "width": 560,
+          "height": 538,
+          "label": "Irene Gil Fernández"
+        },
+        {
+          "file": "7d2069b5d64e854b.webp",
+          "width": 1040,
+          "height": 1040,
+          "label": "Jaehyeon Seo 서재현"
+        },
+        {
+          "file": "4e25ea6639865495.webp",
+          "width": 567,
+          "height": 567,
+          "label": "Yongjin Lee 이용진"
+        },
+        {
+          "file": "020875492c238818.webp",
+          "width": 1000,
+          "height": 1000,
+          "label": "Songji Chae 채송지"
+        },
+        {
+          "file": "599955274ebe159e.webp",
+          "width": 1000,
+          "height": 1000,
+          "label": "Misuk Jin 진미숙"
+        },
+        {
+          "file": "cc7954a6fd1272ad.webp",
+          "width": 300,
+          "height": 300,
+          "label": "Sohyun Kim 김소현"
+        },
+        {
+          "file": "45132590037bd754.webp",
+          "width": 1000,
+          "height": 1000,
+          "label": "Soyun Jeong 정소연"
+        }
+      ]
+    },
+    {
+      "id": "event-posters-and-programs",
+      "title": "Event posters and programs",
+      "images": [
+        {
+          "file": "24b2b3b3b066aa2b.webp",
+          "width": 724,
+          "height": 1024,
+          "label": "ECOPRO Opening Conference poster"
+        },
+        {
+          "file": "88a25f0aba37f4e7.webp",
+          "width": 724,
+          "height": 1024,
+          "label": "ECOPRO event poster"
+        },
+        {
+          "file": "64926d46e8e766c8.webp",
+          "width": 724,
+          "height": 1024,
+          "label": "Spring 2022 online course poster"
+        },
+        {
+          "file": "07e7a15872003c69.webp",
+          "width": 724,
+          "height": 1024,
+          "label": "Summer 2022 School poster"
+        },
+        {
+          "file": "6371bae536a2d28a.webp",
+          "width": 724,
+          "height": 1024,
+          "label": "Autumn 2022 course poster"
+        },
+        {
+          "file": "4a4448e61123c35a.webp",
+          "width": 735,
+          "height": 1040,
+          "label": "Summer 2026"
+        },
+        {
+          "file": "e55cd2d420498938.webp",
+          "width": 939,
+          "height": 1040,
+          "label": "Winter school 2026"
+        },
+        {
+          "file": "89fa4d60c4346a2c.webp",
+          "width": 427,
+          "height": 640,
+          "label": "1st Early Career Workshop in Extremal Combinatorics"
+        },
+        {
+          "file": "bd3ee9140949a2e5.webp",
+          "width": 1040,
+          "height": 553,
+          "label": "Summer school 2025"
+        },
+        {
+          "file": "3c18b3caf906a6f2.webp",
+          "width": 723,
+          "height": 1024,
+          "label": "Summer 2026"
+        },
+        {
+          "file": "577f7d20494e4f48.webp",
+          "width": 735,
+          "height": 1040,
+          "label": "Summer school 2025"
+        },
+        {
+          "file": "198e042982b210dd.webp",
+          "width": 1040,
+          "height": 702,
+          "label": "Winter school 2025"
+        },
+        {
+          "file": "49cd7e912d24a493.webp",
+          "width": 735,
+          "height": 1040,
+          "label": "Winter school 2025"
+        },
+        {
+          "file": "25811972089d4168.webp",
+          "width": 1040,
+          "height": 624,
+          "label": "4th Developments in Combinatorics online workshop"
+        },
+        {
+          "file": "87a3edf6f6faff93.webp",
+          "width": 1040,
+          "height": 378,
+          "label": "Autumn 2022"
+        },
+        {
+          "file": "0751e559c4501454.webp",
+          "width": 1040,
+          "height": 377,
+          "label": "Autumn 2022"
+        },
+        {
+          "file": "988cdcd83971cc2a.webp",
+          "width": 1040,
+          "height": 381,
+          "label": "Autumn 2022"
+        },
+        {
+          "file": "0ddfa1135458ba79.webp",
+          "width": 1040,
+          "height": 624,
+          "label": "Autumn 2022"
+        },
+        {
+          "file": "de33745a8b2b6616.webp",
+          "width": 735,
+          "height": 1040,
+          "label": "Autumn 2024"
+        },
+        {
+          "file": "c0adf3b7b28612d3.webp",
+          "width": 694,
+          "height": 1040,
+          "label": "Spring 2024"
+        },
+        {
+          "file": "389fcf7d6d6ff913.webp",
+          "width": 735,
+          "height": 1040,
+          "label": "Summer 2023"
+        },
+        {
+          "file": "7f6c8c2bd50897c7.webp",
+          "width": 212,
+          "height": 300,
+          "label": "Summer 2024"
+        },
+        {
+          "file": "1d29f4f74feb1853.webp",
+          "width": 201,
+          "height": 300,
+          "label": "Winter 2024"
+        },
+        {
+          "file": "2f95765bf3c86078.webp",
+          "width": 735,
+          "height": 1040,
+          "label": "Winter School “Statistical physics and combinatorics”"
+        },
+        {
+          "file": "08e9b219b91a42d6.webp",
+          "width": 1024,
+          "height": 653,
+          "label": "Communications in Combinatorics Workshop 2025"
+        },
+        {
+          "file": "2430e9051415a5e2.webp",
+          "width": 724,
+          "height": 1024,
+          "label": "Communications in Combinatorics Workshop 2025"
+        },
+        {
+          "file": "ea9762cff404b9e6.webp",
+          "width": 735,
+          "height": 1040,
+          "label": "Development in Combinatorics 5th workshop 2025"
+        },
+        {
+          "file": "6411f5711eabb2f0.webp",
+          "width": 735,
+          "height": 1040,
+          "label": "1st ECOPRO Combinatorial Week workshop 2023"
+        },
+        {
+          "file": "e0d794d9df1da5e7.webp",
+          "width": 1040,
+          "height": 624,
+          "label": "Development in Combinatorics 3rd workshop 2023"
+        },
+        {
+          "file": "872ed25aabf47e1a.webp",
+          "width": 1040,
+          "height": 595,
+          "label": "Autumn course 2024"
+        },
+        {
+          "file": "75be81bf49478db0.webp",
+          "width": 1040,
+          "height": 451,
+          "label": "Summer school 2024"
+        },
+        {
+          "file": "786be0c6d4694e5b.webp",
+          "width": 1040,
+          "height": 624,
+          "label": "Online workshop “Developments in Combinatorics”"
+        },
+        {
+          "file": "bb9549ea13b0e3f1.webp",
+          "width": 735,
+          "height": 1040,
+          "label": "First reading group"
+        },
+        {
+          "file": "c099cf067eb404e8.webp",
+          "width": 1040,
+          "height": 1020,
+          "label": "ECOPRO Opening Conference"
+        }
+      ]
+    }
+  ]
+}

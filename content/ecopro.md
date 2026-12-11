@@ -1,28 +1,43 @@
 +++
 title = 'ECOPRO'
-description = 'A retrospective on the Extremal Combinatorics and Probability Group at the Institute for Basic Science in Daejeon, South Korea.'
+description = 'The people, research and events of the Extremal Combinatorics and Probability Group at IBS.'
 +++
 
-The [Extremal Combinatorics and Probability Group](/ecopro/archive/) (ECOPRO) was launched in April 2022 at the Institute for Basic Science in Daejeon, South Korea. I led the group before joining AMSS in Beijing. We set out to build a place where researchers in extremal and probabilistic combinatorics could work with colleagues in graph theory, discrete geometry, Ramsey theory and combinatorial number theory.
+[Overview](#overview) · [People](#people) · [Publications](#publications) · [Events](#events-and-training) · [Gallery](#gallery)
 
-## Research highlights
+## Overview
 
-ECOPRO members and collaborators worked on problems ranging from hereditary set systems to graph cycles, hypergraph densities and recurrence. Selected work from this period includes:
+I founded the **Extremal Combinatorics and Probability Group (ECOPRO)** at the Institute for Basic Science in Daejeon, South Korea, in April 2022 and led it before joining AMSS. The group brought together researchers in extremal and probabilistic combinatorics, graph theory, discrete geometry, Ramsey theory and combinatorial number theory, with an emphasis on training young researchers and building new collaborations.
 
-- [Chvátal’s conjecture](https://arxiv.org/abs/2609.19123): a proof based on a sharp correlation inequality for increasing Boolean functions.
-- [The uniform Turán tetrahedron problem](https://arxiv.org/abs/2609.08336): a determination of the uniform Turán density of the tetrahedron.
-- [Consecutive even cycle lengths](https://arxiv.org/abs/2608.27404): an exact Erdős–Gallai bound for consecutive even cycle lengths.
-- [Monochromatic matchings and Ramsey tilings](https://arxiv.org/abs/2606.24863): structural reductions for two problems in Ramsey theory.
-- [Chromatic thresholds for linear equations and recurrence](https://arxiv.org/abs/2603.05490): links between the chromatic thresholds of linear equations and recurrence.
+[YouTube](https://www.youtube.com/@ibsecopro) for seminars and conference talks · [Bilibili](https://space.bilibili.com/1131132367) for courses and reading groups
 
-In my 2026 overview of ECOPRO, I counted 258 papers from the group. The [ECOPRO publication list](/ecopro/papers/) covers the group’s work more broadly.
+## People
 
-## People and training
+ECOPRO brought together research fellows, postdocs, students and visitors from around the world. During my time at IBS I worked with 18 postdoctoral researchers. The roster records group members and alumni separately from short-term visitors.
 
-One of the most rewarding parts of ECOPRO was seeing young researchers start collaborations and develop their own research directions. Over my time at IBS, I worked with 18 postdoctoral researchers. The group also hosted visitors, ran regular seminars and reading groups, and made lectures available online. The [2025 Summer Research Program](/ecopro/summer-research-2025/) brought undergraduate and graduate students together for two months of study and research.
+[Members, alumni and visitors →](/ecopro/people/)
 
-## Conferences and schools
+## Publications
 
-ECOPRO organized summer and winter schools and workshops for early-career researchers. In August 2026, I chaired the organizing committee for the inaugural [ASIACOMB](https://asiacomb.com/), held in Daejeon on August 24–28. The program included [nine plenary talks, 145 contributed talks and six posters](/ecopro/asiacomb-2026/), as well as the Asian Prize for Combinatorics lecture.
+The archived IBS bibliography has **279 entries**: 80 under publication years, 5 marked *To appear*, and 194 listed as preprints.
 
-See the [archived IBS group overview](/ecopro/archive/) for the original introduction. See the [recordings](/ecopro/videos/) for conference talks, seminars and courses.
+- [Chvátal’s conjecture](https://arxiv.org/abs/2609.19123): a proof via a sharp correlation inequality for increasing Boolean functions.
+- [The uniform Turán tetrahedron problem](https://arxiv.org/abs/2609.08336): the uniform Turán density of the tetrahedron is one half.
+- [The Erdős–Szemerédi sunflower conjecture](https://arxiv.org/abs/2610.26686): a solution for every sunflower size.
+- [Consecutive even cycle lengths](https://arxiv.org/abs/2608.27404): a sharp Erdős–Gallai bound.
+- [Monochromatic matchings and Ramsey tilings](https://arxiv.org/abs/2606.24863): structural reductions for two Ramsey-theoretic problems.
+- [Chromatic thresholds for linear equations](https://arxiv.org/abs/2603.05490): connections between colouring and recurrence.
+
+[Full ECOPRO bibliography →](/ecopro/papers/)
+
+## Events and training
+
+Summer and winter schools, workshops, reading groups and regular seminars gave students and early-career researchers places to learn new methods, present work and start collaborations. The 2025 Summer Research Program brought undergraduate and graduate students together for two months of research. I chaired the inaugural **ASIACOMB**, held in Daejeon in August 2026.
+
+[Events and training archive →](/ecopro/events/) · [ASIACOMB 2026](https://asiacomb.com/)
+
+## Gallery
+
+Photographs from the IBS group site, including conferences, schools, research programs and group life.
+
+[Browse the photo archive →](/ecopro/gallery/)
