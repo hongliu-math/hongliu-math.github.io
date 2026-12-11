@@ -2,9 +2,9 @@
 title = 'Home'
 +++
 
-I serve as Lo Yang Distinguished Research Fellow (杨乐首席研究员) at the [Academy of Mathematics and Systems Science, Chinese Academy of Sciences](https://english.amss.cas.cn/) (AMSS, CAS) in Beijing, where I started on December 1, 2026.
+Since December 2026, I have been the Yang Le Distinguished Research Fellow (杨乐首席研究员) at the [Academy of Mathematics and Systems Science, Chinese Academy of Sciences](https://amss.cas.cn/) (AMSS, CAS) in Beijing.
 
-Before joining AMSS, I was the head of the [Extremal Combinatorics and Probability Group](/ecopro/) (**ECOPRO**) and a distinguished research fellow (首席科学家) at the Institute for Basic Science (**IBS**). Previously, I was a faculty and a [UKRI Future Leaders Fellow](https://www.ukri.org/our-work/developing-people-and-skills/future-leaders-fellowships/) at the Mathematics Institute at [University of Warwick](http://www.warwick.ac.uk/fac/sci/maths/). Before that, I was a [Leverhulme Early Career Fellow](https://www.leverhulme.ac.uk/early-career-fellowships), working with [Oleg Pikhurko](https://homepages.warwick.ac.uk/~maskat/). I got my Ph.D. in 2015 at [University of Illinois at Urbana Champaign](http://www.math.uiuc.edu/), advised by [Józsi Balogh](http://www.math.uiuc.edu/~jobal/).
+Before joining CAS, I was the head of the [Extremal Combinatorics and Probability Group](https://www.ibs.re.kr/ecopro/) (**ECOPRO**) and a distinguished research fellow (首席科学家) at the [Institute for Basic Science](https://www.ibs.re.kr/eng.do) (**IBS**). Previously, I was a faculty member and a [UKRI Future Leaders Fellow](https://www.gov.uk/government/news/next-generation-of-prize-winning-researchers-receive-government-investment) at the Mathematics Institute at the [University of Warwick](https://warwick.ac.uk/fac/sci/maths/). Before that, I was a [Leverhulme Early Career Fellow](https://www.iit.edu/news/applied-mathematics-hemanshu-kaul-and-alumnus-hong-liu-give-invited-talks-2018-international), working with [Oleg Pikhurko](https://pikhurko.github.io/). I received my PhD in 2015 from the [University of Illinois Urbana-Champaign](https://math.illinois.edu/), where I was advised by [József Balogh](https://sites.google.com/view/jozsefbaloghmath/home).
 
 - Editorial board @ Combinatorica (2026.1-)
 - Associate editor @ SIAM Journal on Discrete Mathematics (2023.1-2025.12)
