@@ -54,17 +54,20 @@ reverse_bibliography = true
     Combinatorica
 77. [Multicolor Erdős–Rogers Functions](https://arxiv.org/abs/2509.12044), with Haoran Luo, Minghui Ouyang.  
     Illinois Journal of Mathematics
-76. [Interpolating chromatic and homomorphism thresholds](https://arxiv.org/abs/2502.09576), with Xinqi Huang, Mingyuan Rong, Zixiang Xu.  
-    Journal of Combinatorial Theory, Series B
-75. [The sharp threshold for rainbow stackings of random edge-colourings](https://arxiv.org/abs/2606.31376), with Guorui Ma, Yangrui Xiang, Zhifei Yan.  
-    Bulletin of the London Mathematical Society
-74. [Edge-spectral Turán theorems for color-critical graphs with applications](https://arxiv.org/abs/2511.15431), with Yongtao Li, Shengtong Zhang.  
+76. [Edge-spectral Turán theorems for color-critical graphs with applications](https://arxiv.org/abs/2511.15431), with Yongtao Li, Shengtong Zhang.  
     SIAM Journal on Discrete Mathematics
-73. [Stability with minuscule structure for chromatic thresholds](https://arxiv.org/abs/2506.14748), with Jaehoon Kim, Chong Shangguan, Guanghui Wang, Zhuo Wu, Yisai Xue.  
-    Peking Mathematical Journal
+
+## 2027
+
+75. [Interpolating chromatic and homomorphism thresholds](https://arxiv.org/abs/2502.09576), with Xinqi Huang, Mingyuan Rong, Zixiang Xu.  
+    Journal of Combinatorial Theory, Series B, **182** (2027), 286–324.
 
 ## 2026
 
+74. [The sharp threshold for rainbow stackings of random edge-colourings](https://arxiv.org/abs/2606.31376), with Guorui Ma, Yangrui Xiang, Zhifei Yan.  
+    Bulletin of the London Mathematical Society, **58** (2026), e70522.
+73. [Stability with minuscule structure for chromatic thresholds](https://arxiv.org/abs/2506.14748), with Jaehoon Kim, Chong Shangguan, Guanghui Wang, Zhuo Wu, Yisai Xue.  
+    Peking Mathematical Journal (2026), published online.
 72. [Geometric constructions for Ramsey-Turán theory](/assets/61614b24-RT-Mar18-2021.pdf), with Christian Reiher, Maryam Sharifzadeh, Katherine Staden.  
     Journal of the European Mathematical Society, **28**(1) (2026), 79–112.
 71. [Set families: restricted distances via restricted intersections](https://arxiv.org/abs/2504.12296), with Zichao Dong, Jun Gao, Minghui Ouyang, Qiang Zhou.  
