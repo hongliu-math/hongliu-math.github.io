@@ -5,8 +5,6 @@ url = '/ecopro/people/'
 
 [← ECOPRO overview](/ecopro/) · [Members and alumni](#members-and-alumni) · [Visitor calendar](#visitor-calendar)
 
-A historical roster of the Extremal Combinatorics and Probability Group at IBS and its visitors. Dates indicate ECOPRO appointments or visits, not degree dates. Where an end date was not recorded, only the start is shown.
-
 ## Members and alumni
 
 **Chief investigator:** Hong Liu 刘鸿 (from April 2022).
@@ -24,7 +22,7 @@ A historical roster of the Extremal Combinatorics and Probability Group at IBS a
 - Dongyeap Kang 강동엽 (Young Scientist Fellow, from June 2023)
 - Zichao Dong 董子超 (2024–2026)
 - Ander Lamaison (2024–2025)
-- Bjarne Schülke (Young Scientist Fellow, July 2024–November 2026; joined DIMAG in December 2026)
+- Bjarne Schülke (Young Scientist Fellow, July 2024–November 2026)
 - Felix Christian Clemen (August–December 2024)
 - Eng Keat Hng (from September 2024)
 - Zhifei Yan 阎知非 (from September 2025)
@@ -83,7 +81,7 @@ Uri Bae, Songji Chae 채송지, Misuk Jin 진미숙, Soyun Jeong 정소연, Kyun
 
 ## Visitor calendar
 
-The IBS calendar records 126 distinct date entries for 102 named visitors after merging a duplicate. Dates are grouped by start year. Repeat dates for one visitor are shown together within each year, and affiliations are as listed at the time. Calendar dates reflect scheduled visits and do not certify attendance.
+The calendar lists 126 visits by 102 distinct visitors.
 
 ### 2026
 
@@ -216,5 +214,3 @@ The IBS calendar records 126 distinct date entries for 102 named visitors after 
 - Jeong Han Kim (KIAS): May 10–13.
 - Seogjin Kim (Konkuk Univ): Aug 8–10.
 - Bjarne Schülke (Caltech, US): Sep 4–18.
-
-Sources: IBS ECOPRO’s [Members](https://www.ibs.re.kr/ecopro/members/), [Former members](https://www.ibs.re.kr/ecopro/former-members-2/) and [Visitor calendar](https://www.ibs.re.kr/ecopro/visitors/?date1=all), and [IBS DIMAG’s public announcements](https://dimag.ibs.re.kr/category/news/) of appointments and transitions. Calendar captured December 11, 2026.
