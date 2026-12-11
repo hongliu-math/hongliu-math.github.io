@@ -27,10 +27,11 @@ The `+++` block at the top of each page contains its title. Below that, use Mark
 ```markdown
 ## 2027
 
-1. [Paper title](https://arxiv.org/abs/example), 20 pages.  
-   *with Coauthor One, Coauthor Two*  
+1. [Paper title](https://arxiv.org/abs/example), with Coauthor One, Coauthor Two.  
    Journal name, 2027.
 ```
+
+Keep the title and coauthors on one line, leave coauthor names unlinked, and place the venue on a separate line when applicable. Omit standalone page counts; retain cited journal page ranges and article numbers.
 
 On Publications, the numbered groups count down from the newest entry to 1. Keep the numbering continuous across sections; a new preprint goes in Publications only unless Hong explicitly selects it for the home page.
 
