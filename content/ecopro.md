@@ -7,19 +7,19 @@ description = 'The people, research and events of the Extremal Combinatorics and
 
 ## Overview
 
-I founded the **Extremal Combinatorics and Probability Group (ECOPRO)** at the Institute for Basic Science in Daejeon, South Korea, in April 2022 and led it before joining AMSS. The group brought together researchers in extremal and probabilistic combinatorics, graph theory, discrete geometry, Ramsey theory and combinatorial number theory, with an emphasis on training young researchers and building new collaborations.
+I founded the **Extremal Combinatorics and Probability Group (ECOPRO)** at the Institute for Basic Science in Daejeon, South Korea, in April 2022 and led it till November 2026 before joining CAS. The group brought together researchers in extremal and probabilistic combinatorics, graph theory, discrete geometry, Ramsey theory and combinatorial number theory, with an emphasis on training young researchers and building new collaborations.
 
 [YouTube](https://www.youtube.com/@ibsecopro) for seminars and conference talks · [Bilibili](https://space.bilibili.com/1131132367) for courses and reading groups
 
 ## People
 
-ECOPRO brought together research fellows, postdocs, students and visitors from around the world. During my time at IBS I worked with 18 postdoctoral researchers. The roster records group members and alumni separately from short-term visitors.
+ECOPRO brought together research fellows, postdocs, students and visitors from around the world. During my time at IBS I worked with 18 postdoctoral researchers.
 
 [Members, alumni and visitors →](/ecopro/people/)
 
 ## Publications
 
-The archived IBS bibliography has **279 entries**: 80 under publication years, 5 marked *To appear*, and 194 listed as preprints.
+ECOPRO’s publications list contains 279 entries: 80 under publication years, 5 marked *To appear*, and 194 listed as preprints.
 
 - [Chvátal’s conjecture](https://arxiv.org/abs/2609.19123): a proof via a sharp correlation inequality for increasing Boolean functions.
 - [The uniform Turán tetrahedron problem](https://arxiv.org/abs/2609.08336): the uniform Turán density of the tetrahedron is one half.
