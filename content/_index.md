@@ -2,9 +2,9 @@
 title = 'Home'
 +++
 
-I am the Yang Le Distinguished Research Fellow (杨乐首席研究员) at the [Academy of Mathematics and Systems Science, Chinese Academy of Sciences](https://english.amss.cas.cn/) (AMSS, CAS).
+我现任中国科学院数学与系统科学研究院杨乐首席研究员。曾任韩国基础科学研究院首席科学家及极值组合与概率研究中心主任，此前任教于英国华威大学，并入选英国研究与创新署未来领袖学者计划。2015年获美国伊利诺伊大学厄巴纳－香槟分校博士学位。
 
-Previously, I was the head of [Extremal Combinatorics and Probability Group](https://www.ibs.re.kr/ecopro/) (ECOPRO) and a distinguished research fellow (首席科学家) at [Institute for Basic Science](https://www.ibs.re.kr/eng.do) (IBS). Before that, I was a faculty member and a [UKRI Future Leaders Fellow](https://www.gov.uk/government/news/next-generation-of-prize-winning-researchers-receive-government-investment) at [University of Warwick](https://warwick.ac.uk/fac/sci/maths/). I received my PhD in 2015 from [University of Illinois Urbana-Champaign](https://math.illinois.edu/), advised by [József Balogh](https://sites.google.com/view/jozsefbaloghmath/home).
+I am the Yang Le Distinguished Research Fellow at the [Academy of Mathematics and Systems Science, Chinese Academy of Sciences](https://english.amss.cas.cn/) (AMSS, CAS). Previously, I was the head of [Extremal Combinatorics and Probability Group](https://www.ibs.re.kr/ecopro/) and a distinguished research fellow at [Institute for Basic Science](https://www.ibs.re.kr/eng.do). Before that, I was a faculty member and a [UKRI Future Leaders Fellow](https://www.gov.uk/government/news/next-generation-of-prize-winning-researchers-receive-government-investment) at [University of Warwick](https://warwick.ac.uk/fac/sci/maths/). I received my PhD in 2015 from [University of Illinois Urbana-Champaign](https://math.illinois.edu/), advised by [József Balogh](https://sites.google.com/view/jozsefbaloghmath/home).
 
 ## Service
 
