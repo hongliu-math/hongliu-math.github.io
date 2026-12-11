@@ -1,0 +1,6 @@
+{{- $id := .Get 0 -}}
+{{- $title := .Get 1 -}}
+<details class="ecopro-album" id="{{ $id }}"{{ if eq (.Get 2) "open" }} open{{ end }}>
+  <summary>{{ $title }}</summary>
+  {{ .Inner | strings.TrimSpace | .Page.RenderString (dict "display" "block") }}
+</details>

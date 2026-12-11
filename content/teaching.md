@@ -2,28 +2,27 @@
 title = 'Teaching'
 +++
 
-## Autumn 2024 Extremal Combinatorics II. Methods
-
+{{< teaching-course "autumn-2024-extremal-combinatorics-ii-methods" "Autumn 2024 Extremal Combinatorics II. Methods" "open" >}}
 > [Autumn 2024](/teaching/autumn-2024/)
+{{< /teaching-course >}}
 
-## Spring 2024 Extremal Combinatorics I. Topics
-
+{{< teaching-course "spring-2024-extremal-combinatorics-i-topics" "Spring 2024 Extremal Combinatorics I. Topics" >}}
 > [Spring 2024](/teaching/spring-2024/)
+{{< /teaching-course >}}
 
-## Autumn 2022 Topics in Extremal Combinatorics
-
+{{< teaching-course "autumn-2022-topics-in-extremal-combinatorics" "Autumn 2022 Topics in Extremal Combinatorics" >}}
 > [Autumn 2022](/teaching/autumn-2022/)
+{{< /teaching-course >}}
 
-## Summer 2022 Convexity space
-
+{{< teaching-course "summer-2022-convexity-space" "Summer 2022 Convexity space" >}}
 > [Summer 2022](/teaching/summer-2022/)
+{{< /teaching-course >}}
 
-## Spring 2022 Discrete geometry
-
+{{< teaching-course "spring-2022-discrete-geometry" "Spring 2022 Discrete geometry" >}}
 > [Spring 2022](/teaching/spring-2022/)
+{{< /teaching-course >}}
 
-## Autumn 2021 Topics 2
-
+{{< teaching-course "autumn-2021-topics-2" "Autumn 2021 Topics 2" >}}
 [Note](/assets/744fe406-SDU2021-Fall.pdf)
 
 [Videos](https://www.bilibili.com/video/BV17L411t7RP?p=1)
@@ -76,9 +75,9 @@ title = 'Teaching'
 32. Exponential decay of intersection in Hamming space, application on improvement of Gilbert-Varshamov bound for q-ary codes  Tablet note [file unavailable in source archive]
 33. Dimensionality reduction, Johnson-Lindenstrauss lemma  [Tablet note](/assets/277ed29a-fall33-tab.pdf)
 34. Subspace embedding, least square regression  [Tablet note](/assets/22256fb1-fall34-tab.pdf)
+{{< /teaching-course >}}
 
-## Summer 2021 Entropy method
-
+{{< teaching-course "summer-2021-entropy-method" "Summer 2021 Entropy method" >}}
 [Note](/assets/b086a71a-entropy-SDU2021-summer.pdf)
 
 [Videos](https://www.bilibili.com/video/BV11f4y157f1)
@@ -90,9 +89,9 @@ title = 'Teaching'
 5. Sidorenko’s conjecture for bipartite graphs with a dominating vertex, H-colourings. [Tablet note](/assets/cd6f0f15-entropy5-tab.pdf)
 6. Independent sets in bipartite regular graphs, counting matroids. [Tablet note](/assets/74066331-entropy6-tab.pdf)
 7. Tao’s entropy proof for sunflower. [Tablet note](/assets/c988cae7-entropy7-tab.pdf)
+{{< /teaching-course >}}
 
-## Spring 2021 Topics 1
-
+{{< teaching-course "spring-2021-topics-1" "Spring 2021 Topics 1" >}}
 [Videos](https://www.bilibili.com/video/BV11N41197P8)
 
 ## Part 1. Turán problem
@@ -132,15 +131,16 @@ title = 'Teaching'
 
 15. Kleitman-Winston graph container theorem, application to counting intersecting families [Tablet note](/assets/82d54e19-lecture15-tab.pdf) [Note-15](/assets/5cda1b45-topic-comb-lecture15.pdf)[](http://homepages.warwick.ac.uk/staff/H.Liu.9/topic-comb-lecture15.pdf)
 16. Hypergraph container, count maximal triangle-free graphs [Tablet note](/assets/2d82f3e2-lecture16-tab.pdf) [Note-16](/assets/ecc88e88-topic-comb-lecture16.pdf)
+{{< /teaching-course >}}
 
-## Robust sublinear expander
-
+{{< teaching-course "robust-sublinear-expander" "Robust sublinear expander" >}}
 [Note](/assets/dcce316c-sublinear-expander-note-July16.pdf)
 
 [Videos](https://www.bilibili.com/video/BV1tA411v7pz?p=1)
+{{< /teaching-course >}}
 
-## Cycles and trees in (pseudorandom)graphs
-
+{{< teaching-course "cycles-and-trees-in-pseudorandomgraphs" "Cycles and trees in (pseudorandom)graphs" >}}
 [Note](/assets/842afe78-cycles-trees-Oct17.pdf)
 
 [Videos](https://www.youtube.com/watch?v=fF3ize-IOHA&list=PLu06QHBZ8gatzn4k7fBqqCy5r2iAZJFCi&ab_channel=JaehoonKim)
+{{< /teaching-course >}}
