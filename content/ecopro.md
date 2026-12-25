@@ -19,7 +19,7 @@ ECOPRO brought together research fellows, postdocs, students and visitors from a
 
 ## Publications
 
-ECOPRO’s publications list contains 278 entries: 112 under publication years, 12 marked *To appear*, and 154 listed as preprints.
+ECOPRO’s publications list contains 278 entries: 112 under publication years, 15 marked *To appear*, and 151 listed as preprints.
 
 {{< teaching-course "highlights" "Highlights" >}}
 1. [Matching statistics in regular hypergraphs and applications](https://arxiv.org/abs/2611.17197), Hyunwoo Lee.
