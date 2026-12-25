@@ -36,19 +36,21 @@ reverse_bibliography = true
 91. [Triangle packings in randomly perturbed graphs](https://arxiv.org/abs/2604.25250), with Xinbu Cheng, Lanchao Wang, Zhifei Yan.
 90. [A dichotomy for hypergraph Zarankiewicz problems on axis-parallel boxes](https://arxiv.org/abs/2604.20815), with Ting-Wei Chao, Zichao Dong, Xichao Shu, Shuaichao Wang.
 89. [Chromatic thresholds for linear equations and recurrence](https://arxiv.org/abs/2603.05490), with Zhuo Wu, Ningyuan Yang, Shengtong Zhang.
-88. [Colour diversity in spanning structures under Dirac-type conditions](https://arxiv.org/abs/2602.23801), with Xinbu Cheng, Xinqi Huang, Bin Wang, Zhifei Yan.
-87. [Extremal constructions for apex partite hypergraphs](https://arxiv.org/abs/2510.07997), with Qiyuan Chen, Ke Ye.
-86. [Infinitely many groups exhibiting intermediate growth in maximal sum-free sets](https://arxiv.org/abs/2509.19248), with József Balogh, Ramon I. Garcia, Ningyuan Yang.
-85. [An edge-spectral Erdős-Stone-Simonovits theorem and its stability](https://arxiv.org/abs/2508.15271), with Yongtao Li, Shengtong Zhang.
-84. [Induced rational exponents and bipartite subgraphs in $K\_{s,s}$-free graphs](https://arxiv.org/abs/2506.09020), with Zichao Dong, Jun Gao, Ruonan Li.
-83. [Induced even cycles in locally sparse graphs](https://arxiv.org/abs/2411.12659), with Laihao Ding, Jun Gao, Bingyu Luan, Shumin Sun.
-82. [Beyond chromatic threshold via $(p,q)$-theorem, and sharp blow-up phenomenon](https://arxiv.org/abs/2403.17910), with Chong Shangguan, Jozef Skokan, Zixiang Xu.  
+88. [Extremal constructions for apex partite hypergraphs](https://arxiv.org/abs/2510.07997), with Qiyuan Chen, Ke Ye.
+87. [Infinitely many groups exhibiting intermediate growth in maximal sum-free sets](https://arxiv.org/abs/2509.19248), with József Balogh, Ramon I. Garcia, Ningyuan Yang.
+86. [An edge-spectral Erdős-Stone-Simonovits theorem and its stability](https://arxiv.org/abs/2508.15271), with Yongtao Li, Shengtong Zhang.
+85. [Induced rational exponents and bipartite subgraphs in $K\_{s,s}$-free graphs](https://arxiv.org/abs/2506.09020), with Zichao Dong, Jun Gao, Ruonan Li.
+84. [Induced even cycles in locally sparse graphs](https://arxiv.org/abs/2411.12659), with Laihao Ding, Jun Gao, Bingyu Luan, Shumin Sun.
+83. [Beyond chromatic threshold via $(p,q)$-theorem, and sharp blow-up phenomenon](https://arxiv.org/abs/2403.17910), with Chong Shangguan, Jozef Skokan, Zixiang Xu.  
     An extended abstract of this paper appears in [SOCG 2024](https://socg24.athenarc.gr/socg.html).
-81. [Graph with any rational density and no rich subsets of linear size](https://arxiv.org/abs/2402.13825), with Seonghyuk Im, Suyun Jiang, Tuan Tran.
-80. [A bandwidth theorem for graph transversals](https://arxiv.org/abs/2302.09637), with Debsoumya Chakraborti, Seonghyuk Im, Jaehoon Kim.
+82. [A bandwidth theorem for graph transversals](https://arxiv.org/abs/2302.09637), with Debsoumya Chakraborti, Seonghyuk Im, Jaehoon Kim.
 
 ## To appear
 
+81. [Graph with any rational density and no rich subsets of linear size](https://arxiv.org/abs/2402.13825), with Seonghyuk Im, Suyun Jiang, Tuan Tran.  
+    Journal of Combinatorial Theory, Series B
+80. [Colour diversity in spanning structures under Dirac-type conditions](https://arxiv.org/abs/2602.23801), with Xinbu Cheng, Xinqi Huang, Bin Wang, Zhifei Yan.  
+    SIAM Journal on Discrete Mathematics
 79. [Minimum-degree thresholds beyond bounded colourability](https://arxiv.org/abs/2610.39759), with Xinqi Huang.  
     Survey in ICCM proceedings 2025
 78. [Optimal bounds on the polynomial Schur’s theorem](https://arxiv.org/abs/2404.00794), with Jaehoon Kim, Péter Pál Pach.  
